@@ -1,0 +1,345 @@
+
+/* =================================
+   LOCAL GUIDANCE PAGE
+================================= */
+
+.local-guidance-page {
+  width: 100%;
+  background: #ffffff;
+  color: #263c35;
+  box-sizing: border-box;
+}
+
+/* HERO */
+
+.local-guidance-hero {
+  width: 100%;
+  padding: 115px 7% 105px;
+  background: #f1f5ef;
+  box-sizing: border-box;
+}
+
+.local-guidance-hero-content {
+  max-width: 1050px;
+  margin: auto;
+}
+
+.local-guidance-label,
+.local-guidance-intro-heading > span,
+.local-guidance-areas-heading > span,
+.local-guidance-city-content > span,
+.local-guidance-faq-heading > span {
+  display: block;
+  color: #176457;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 23px;
+}
+
+.local-guidance-hero h1 {
+  max-width: 800px;
+  margin: 0 0 25px;
+  color: #174a43;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(45px, 6vw, 76px);
+  font-weight: 500;
+  line-height: 1.12;
+}
+
+.local-guidance-hero h1 em {
+  display: block;
+  color: #789b8b;
+  font-weight: 500;
+}
+
+.local-guidance-hero-content > p {
+  max-width: 680px;
+  color: #65746d;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.local-guidance-hero-note {
+  margin-top: 35px;
+  padding-left: 17px;
+  border-left: 2px solid #789b8b;
+  color: #45675b;
+  font-size: 12px;
+}
+
+/* INTRO */
+
+.local-guidance-intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  padding: 105px 7%;
+  max-width: 1450px;
+  margin: auto;
+  box-sizing: border-box;
+}
+
+.local-guidance-intro-heading h2,
+.local-guidance-areas-heading h2,
+.local-guidance-city-content h2,
+.local-guidance-faq-heading h2 {
+  margin: 0;
+  color: #174a43;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.local-guidance-intro-heading h2 em,
+.local-guidance-areas-heading h2 em,
+.local-guidance-city-content h2 em,
+.local-guidance-faq-heading h2 em {
+  display: block;
+  color: #789b8b;
+  font-weight: 500;
+}
+
+.local-guidance-intro-content {
+  padding-top: 30px;
+}
+
+.local-guidance-intro-content p {
+  margin: 0 0 20px;
+  color: #65746d;
+  font-size: 14px;
+  line-height: 1.95;
+}
+
+/* GUIDANCE AREAS */
+
+.local-guidance-areas {
+  padding: 100px 7%;
+  background: #f5f8f4;
+  box-sizing: border-box;
+}
+
+.local-guidance-areas-heading {
+  max-width: 700px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.local-guidance-areas-heading > p {
+  max-width: 600px;
+  margin: 20px auto 0;
+  color: #65746d;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.local-guidance-list {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.local-guidance-item {
+  display: grid;
+  grid-template-columns: 65px 1fr 30px;
+  align-items: center;
+  gap: 25px;
+  padding: 30px 15px;
+  border-bottom: 1px solid #dce6de;
+}
+
+.local-guidance-number {
+  color: #789b8b;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 27px;
+}
+
+.local-guidance-item h3 {
+  margin: 0 0 9px;
+  color: #174a43;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.local-guidance-item p {
+  max-width: 700px;
+  margin: 0;
+  color: #65746d;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.local-guidance-arrow {
+  color: #789b8b;
+  font-size: 18px;
+}
+
+/* CITY ORIENTATION */
+
+.local-guidance-city {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 80px;
+  padding: 110px 7%;
+  max-width: 1450px;
+  margin: auto;
+  box-sizing: border-box;
+}
+
+.local-guidance-city-content > p {
+  max-width: 450px;
+  margin-top: 22px;
+  color: #65746d;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.local-guidance-city-details > div {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 19px 0;
+  border-bottom: 1px solid #e1e9e3;
+}
+
+.local-guidance-city-details span {
+  color: #789b8b;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 23px;
+}
+
+.local-guidance-city-details p {
+  margin: 0;
+  color: #52675e;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* FAQ */
+
+.local-guidance-faq {
+  padding: 100px 7%;
+  background: #f5f8f4;
+  box-sizing: border-box;
+}
+
+.local-guidance-faq-heading {
+  max-width: 950px;
+  margin: 0 auto 45px;
+}
+
+.local-guidance-faq-list {
+  max-width: 950px;
+  margin: auto;
+}
+
+.local-guidance-faq-item {
+  padding: 22px 0;
+  border-bottom: 1px solid #dce6de;
+}
+
+.local-guidance-faq-item summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  color: #174a43;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.local-guidance-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.local-guidance-faq-icon {
+  color: #176457;
+  font-size: 22px;
+  font-weight: 400;
+  transition: transform 0.25s ease;
+}
+
+.local-guidance-faq-item[open] .local-guidance-faq-icon {
+  transform: rotate(45deg);
+}
+
+.local-guidance-faq-item > p {
+  max-width: 800px;
+  margin: 18px 0 0;
+  color: #65746d;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* DISCLAIMER */
+
+.local-guidance-disclaimer {
+  max-width: 1050px;
+  margin: auto;
+  padding: 45px 7%;
+  box-sizing: content-box;
+}
+
+.local-guidance-disclaimer p {
+  margin: 0;
+  padding-left: 18px;
+  border-left: 2px solid #789b8b;
+  color: #78877f;
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .local-guidance-intro,
+  .local-guidance-city {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 650px) {
+  .local-guidance-hero {
+    padding: 85px 6%;
+  }
+
+  .local-guidance-intro {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 75px 6%;
+  }
+
+  .local-guidance-intro-content {
+    padding-top: 0;
+  }
+
+  .local-guidance-areas {
+    padding: 75px 6%;
+  }
+
+  .local-guidance-item {
+    grid-template-columns: 40px 1fr;
+    gap: 14px;
+    padding: 24px 0;
+  }
+
+  .local-guidance-arrow {
+    display: none;
+  }
+
+  .local-guidance-city {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 75px 6%;
+  }
+
+  .local-guidance-faq {
+    padding: 75px 6%;
+  }
+
+  .local-guidance-disclaimer {
+    padding: 35px 6%;
+  }
+}

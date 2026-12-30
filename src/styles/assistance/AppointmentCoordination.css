@@ -1,0 +1,365 @@
+
+/* =================================
+   APPOINTMENT COORDINATION PAGE
+================================= */
+
+.appointment-page {
+  width: 100%;
+  background: #ffffff;
+  color: #263c35;
+  box-sizing: border-box;
+}
+
+/* HERO */
+
+.appointment-hero {
+  width: 100%;
+  padding: 115px 7% 105px;
+  background: #f1f5ef;
+  box-sizing: border-box;
+}
+
+.appointment-hero-content {
+  max-width: 1050px;
+  margin: auto;
+}
+
+.appointment-label,
+.appointment-intro-heading > span,
+.appointment-process-heading > span,
+.appointment-preparation-content > span,
+.appointment-faq-heading > span {
+  display: block;
+  color: #176457;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 23px;
+}
+
+.appointment-hero h1 {
+  max-width: 800px;
+  margin: 0 0 25px;
+  color: #174a43;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(45px, 6vw, 76px);
+  font-weight: 500;
+  line-height: 1.12;
+}
+
+.appointment-hero h1 em {
+  display: block;
+  color: #789b8b;
+  font-weight: 500;
+}
+
+.appointment-hero-content > p {
+  max-width: 680px;
+  color: #65746d;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.appointment-hero-note {
+  margin-top: 35px;
+  padding-left: 17px;
+  border-left: 2px solid #789b8b;
+  color: #45675b;
+  font-size: 12px;
+}
+
+/* INTRO */
+
+.appointment-intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  padding: 105px 7%;
+  max-width: 1450px;
+  margin: auto;
+  box-sizing: border-box;
+}
+
+.appointment-intro-heading h2,
+.appointment-process-heading h2,
+.appointment-preparation-content h2,
+.appointment-faq-heading h2 {
+  margin: 0;
+  color: #174a43;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.appointment-intro-heading h2 em,
+.appointment-process-heading h2 em,
+.appointment-preparation-content h2 em,
+.appointment-faq-heading h2 em {
+  display: block;
+  color: #789b8b;
+  font-weight: 500;
+}
+
+.appointment-intro-content {
+  padding-top: 30px;
+}
+
+.appointment-intro-content p {
+  margin: 0 0 20px;
+  color: #65746d;
+  font-size: 14px;
+  line-height: 1.95;
+}
+
+/* PROCESS */
+
+.appointment-process {
+  padding: 100px 7%;
+  background: #f5f8f4;
+  box-sizing: border-box;
+}
+
+.appointment-process-heading {
+  max-width: 700px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.appointment-process-heading > p {
+  max-width: 600px;
+  margin: 20px auto 0;
+  color: #65746d;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.appointment-process-list {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.appointment-process-item {
+  display: grid;
+  grid-template-columns: 65px 1fr 30px;
+  align-items: center;
+  gap: 25px;
+  padding: 30px 15px;
+  border-bottom: 1px solid #dce6de;
+}
+
+.appointment-step-number {
+  color: #789b8b;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 27px;
+}
+
+.appointment-process-item h3 {
+  margin: 0 0 9px;
+  color: #174a43;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.appointment-process-item p {
+  max-width: 700px;
+  margin: 0;
+  color: #65746d;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.appointment-step-arrow {
+  color: #789b8b;
+  font-size: 18px;
+}
+
+/* PREPARATION */
+
+.appointment-preparation {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  column-gap: 80px;
+  row-gap: 35px;
+  padding: 110px 7%;
+  max-width: 1450px;
+  margin: auto;
+  box-sizing: border-box;
+}
+
+.appointment-preparation-content > p {
+  max-width: 450px;
+  margin-top: 22px;
+  color: #65746d;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.appointment-preparation-list {
+  padding-top: 5px;
+}
+
+.appointment-preparation-list > div {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 19px 0;
+  border-bottom: 1px solid #e1e9e3;
+}
+
+.appointment-preparation-list span {
+  color: #789b8b;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 23px;
+}
+
+.appointment-preparation-list p {
+  margin: 0;
+  color: #52675e;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.appointment-preparation-note {
+  grid-column: 2;
+  margin: 0;
+  color: #78877f;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* FAQ */
+
+.appointment-faq {
+  padding: 100px 7%;
+  background: #f5f8f4;
+  box-sizing: border-box;
+}
+
+.appointment-faq-heading {
+  max-width: 950px;
+  margin: 0 auto 45px;
+}
+
+.appointment-faq-list {
+  max-width: 950px;
+  margin: auto;
+}
+
+.appointment-faq-item {
+  padding: 22px 0;
+  border-bottom: 1px solid #dce6de;
+}
+
+.appointment-faq-item summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  color: #174a43;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.appointment-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.appointment-faq-icon {
+  color: #176457;
+  font-size: 22px;
+  font-weight: 400;
+  transition: transform 0.25s ease;
+}
+
+.appointment-faq-item[open] .appointment-faq-icon {
+  transform: rotate(45deg);
+}
+
+.appointment-faq-item > p {
+  max-width: 800px;
+  margin: 18px 0 0;
+  color: #65746d;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* DISCLAIMER */
+
+.appointment-disclaimer {
+  max-width: 1050px;
+  margin: auto;
+  padding: 45px 7%;
+  box-sizing: content-box;
+}
+
+.appointment-disclaimer p {
+  margin: 0;
+  padding-left: 18px;
+  border-left: 2px solid #789b8b;
+  color: #78877f;
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .appointment-intro {
+    gap: 40px;
+  }
+
+  .appointment-preparation {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 650px) {
+  .appointment-hero {
+    padding: 85px 6%;
+  }
+
+  .appointment-intro {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 75px 6%;
+  }
+
+  .appointment-intro-content {
+    padding-top: 0;
+  }
+
+  .appointment-process {
+    padding: 75px 6%;
+  }
+
+  .appointment-process-item {
+    grid-template-columns: 40px 1fr;
+    gap: 14px;
+    padding: 24px 0;
+  }
+
+  .appointment-step-arrow {
+    display: none;
+  }
+
+  .appointment-preparation {
+    grid-template-columns: 1fr;
+    padding: 75px 6%;
+    gap: 25px;
+  }
+
+  .appointment-preparation-note {
+    grid-column: 1;
+  }
+
+  .appointment-faq {
+    padding: 75px 6%;
+  }
+
+  .appointment-disclaimer {
+    padding: 35px 6%;
+  }
+}

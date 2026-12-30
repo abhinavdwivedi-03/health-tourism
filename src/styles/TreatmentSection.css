@@ -1,0 +1,229 @@
+
+/* ==============================
+   TREATMENT SECTION
+================================ */
+
+.treatment-section {
+  width: 100%;
+  padding: 45px 7% 75px;
+  background: var(--color-background);
+}
+
+/* SECTION HEADER */
+
+.treatment-header {
+  width: 100%;
+  margin-bottom: 35px;
+}
+
+.treatment-label {
+  color: var(--color-secondary);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+}
+
+/* HEADING AND BUTTON */
+
+.treatment-heading-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-bottom: 16px;
+}
+
+.treatment-heading-row h2 {
+  color: var(--color-primary);
+  font-size: clamp(40px, 5vw, 58px);
+  line-height: 1.15;
+  font-weight: 500;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.treatment-heading-row h2 span {
+  color: var(--color-secondary);
+}
+
+/* SEE ALL BUTTON */
+
+.treatment-see-all {
+  flex-shrink: 0;
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 14px 21px;
+  color: var(--color-primary);
+  background: transparent;
+  border: 1px solid #B9C9BE;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.treatment-see-all span {
+  font-size: 17px;
+  transition: transform 0.3s ease;
+}
+
+.treatment-see-all:hover {
+  color: #FFFFFF;
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.treatment-see-all:hover span {
+  transform: translate(3px, -3px);
+}
+
+/* DESCRIPTION */
+
+.treatment-intro {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  color: var(--color-muted);
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 0;
+  text-align: left;
+}
+
+/* TREATMENT GRID */
+
+.treatment-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+/* TREATMENT CARDS */
+
+.treatment-card {
+  position: relative;
+  min-height: 290px;
+  padding: 27px 25px;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(145deg, #FFFFFF 0%, #F9FBF8 100%);
+  border: 1px solid #E3EAE2;
+  border-radius: 17px;
+  box-shadow: 0 4px 15px rgba(23, 74, 67, 0.025);
+  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.treatment-card:hover {
+  transform: translateY(-7px);
+  border-color: #B8CEC1;
+  box-shadow: 0 16px 35px rgba(23, 74, 67, 0.09);
+}
+
+/* CARD TOP */
+
+.treatment-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--color-secondary);
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 42px;
+}
+
+.treatment-card-arrow {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #EDF3ED;
+  color: var(--color-primary);
+  font-size: 17px;
+  transition: all 0.35s ease;
+}
+
+.treatment-card:hover .treatment-card-arrow {
+  color: #FFFFFF;
+  background: var(--color-primary);
+  transform: translate(3px, -3px);
+}
+
+/* CARD CONTENT */
+
+.treatment-card h3 {
+  color: var(--color-primary);
+  font-size: 24px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.treatment-card p {
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+/* CARD FOOTER */
+
+.treatment-card-bottom {
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid #E6ECE5;
+  color: var(--color-secondary);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .treatment-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .treatment-heading-row h2 {
+    font-size: 42px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .treatment-section {
+    padding: 35px 5% 50px;
+  }
+
+  .treatment-heading-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .treatment-heading-row h2 {
+    font-size: 38px;
+    white-space: normal;
+  }
+
+  .treatment-see-all {
+    margin-left: 0;
+  }
+
+  .treatment-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .treatment-card {
+    min-height: 250px;
+  }
+}

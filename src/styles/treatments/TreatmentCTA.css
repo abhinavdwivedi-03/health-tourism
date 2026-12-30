@@ -1,0 +1,350 @@
+
+/* =====================================
+   TREATMENT CTA
+===================================== */
+
+.treatment-cta {
+  width: 100%;
+  padding: 85px 7%;
+  background: #f5f8f4;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 65px;
+  box-sizing: border-box;
+}
+
+/* CONTENT */
+
+.treatment-cta-content {
+  max-width: 680px;
+}
+
+.treatment-cta-label {
+  display: inline-block;
+  color: #176457;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.treatment-cta-label::after {
+  content: "";
+  display: block;
+  width: 28px;
+  height: 2px;
+  margin-top: 10px;
+  background: #176457;
+}
+
+.treatment-cta-content h2 {
+  color: #174a43;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(38px, 4.4vw, 55px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 24px 0;
+}
+
+.treatment-cta-content h2 em {
+  display: block;
+  color: #789b8b;
+  font-style: normal;
+}
+
+.treatment-cta-content > p {
+  max-width: 540px;
+  color: #65746d;
+  font-size: 13px;
+  line-height: 1.95;
+  margin: 0 0 32px;
+}
+
+/* BUTTONS */
+
+.treatment-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 28px;
+}
+
+.treatment-cta-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 24px;
+  padding: 16px 23px;
+  background: #174a43;
+  border: 1px solid #174a43;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.treatment-cta-primary:hover {
+  background: #176457;
+  border-color: #176457;
+  transform: translateY(-2px);
+}
+
+.treatment-cta-primary span {
+  font-size: 16px;
+}
+
+.treatment-cta-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid #789b8b;
+  color: #174a43;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.treatment-cta-secondary:hover {
+  color: #176457;
+  border-color: #176457;
+}
+
+.treatment-cta-secondary span {
+  transition: transform 0.3s ease;
+}
+
+.treatment-cta-secondary:hover span {
+  transform: translate(3px, -3px);
+}
+
+/* NOTE */
+
+.treatment-cta-note {
+  margin-top: 42px;
+  padding-top: 20px;
+  border-top: 1px solid #dce5dc;
+}
+
+.treatment-cta-note span {
+  color: #176457;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+.treatment-cta-note p {
+  color: #748078;
+  font-size: 12px;
+  margin: 9px 0 0;
+}
+
+/* =====================================
+   RIGHT VISUAL
+===================================== */
+
+.treatment-cta-visual {
+  min-height: 410px;
+  padding: 25px 28px;
+  background: #174a43;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+/* SUBTLE BACKGROUND DETAIL */
+
+.treatment-cta-visual::before {
+  content: "";
+  position: absolute;
+  width: 370px;
+  height: 370px;
+  border: 1px solid rgba(191, 233, 223, 0.12);
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.treatment-cta-visual::after {
+  content: "";
+  position: absolute;
+  width: 290px;
+  height: 290px;
+  border: 1px solid rgba(191, 233, 223, 0.1);
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* TOP */
+
+.treatment-visual-top,
+.treatment-visual-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.treatment-visual-top {
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(191, 233, 223, 0.2);
+}
+
+.treatment-visual-top span,
+.treatment-visual-bottom span {
+  color: #bfe0d4;
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 1.4px;
+}
+
+/* CENTER */
+
+.treatment-visual-center {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.treatment-cta-circle {
+  width: 160px;
+  height: 160px;
+  border: 1px solid rgba(191, 233, 223, 0.55);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.treatment-cta-inner-circle {
+  width: 132px;
+  height: 132px;
+  border: 1px solid rgba(191, 233, 223, 0.35);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.treatment-cta-inner-circle span {
+  color: #d5e9df;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 90px;
+  font-weight: 400;
+}
+
+.treatment-visual-brand {
+  margin-top: 20px;
+}
+
+.treatment-visual-brand h3 {
+  color: #ffffff;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 19px;
+  font-weight: 500;
+  letter-spacing: 4px;
+  margin: 0 0 6px;
+}
+
+.treatment-visual-brand span {
+  color: #bfe0d4;
+  font-size: 7px;
+  letter-spacing: 1.6px;
+}
+
+.treatment-visual-message {
+  color: #e7f0e9;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 17px;
+  line-height: 1.5;
+  margin: 22px 0 0;
+}
+
+.treatment-visual-message em {
+  display: block;
+  color: #bfe0d4;
+  font-style: normal;
+}
+
+/* BOTTOM */
+
+.treatment-visual-bottom {
+  padding-top: 16px;
+  border-top: 1px solid rgba(191, 233, 223, 0.2);
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 900px) {
+  .treatment-cta {
+    grid-template-columns: 1fr;
+    gap: 45px;
+    padding: 75px 6%;
+  }
+
+  .treatment-cta-content {
+    max-width: 750px;
+  }
+
+  .treatment-cta-visual {
+    min-height: 390px;
+  }
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 600px) {
+  .treatment-cta {
+    padding: 60px 6%;
+    gap: 35px;
+  }
+
+  .treatment-cta-content h2 {
+    font-size: 38px;
+  }
+
+  .treatment-cta-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 23px;
+  }
+
+  .treatment-cta-visual {
+    min-height: 370px;
+    padding: 20px 16px;
+  }
+
+  .treatment-cta-circle {
+    width: 140px;
+    height: 140px;
+  }
+
+  .treatment-cta-inner-circle {
+    width: 115px;
+    height: 115px;
+  }
+
+  .treatment-cta-inner-circle span {
+    font-size: 78px;
+  }
+
+  .treatment-visual-message {
+    font-size: 15px;
+  }
+}

@@ -1,0 +1,386 @@
+
+/* =================================
+   MEDICAL E-VISA PAGE
+================================= */
+
+.medical-evisa-page {
+  width: 100%;
+  background: #ffffff;
+  color: #263c35;
+  box-sizing: border-box;
+}
+
+/* HERO */
+
+.evisa-hero {
+  width: 100%;
+  padding: 115px 7% 105px;
+  background: #f1f5ef;
+  box-sizing: border-box;
+}
+
+.evisa-hero-content {
+  max-width: 1050px;
+  margin: auto;
+}
+
+.evisa-label,
+.evisa-intro-heading > span,
+.evisa-documents-heading > span,
+.evisa-process-heading > span,
+.evisa-faq-heading > span {
+  display: block;
+  color: #176457;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 23px;
+}
+
+.evisa-hero h1 {
+  max-width: 750px;
+  margin: 0 0 25px;
+  color: #174a43;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(45px, 6vw, 76px);
+  font-weight: 500;
+  line-height: 1.12;
+}
+
+.evisa-hero h1 span {
+  display: block;
+  color: #789b8b;
+}
+
+.evisa-hero-content > p {
+  max-width: 650px;
+  color: #65746d;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.evisa-hero-note {
+  margin-top: 35px;
+  padding-left: 17px;
+  border-left: 2px solid #789b8b;
+  color: #45675b;
+  font-size: 12px;
+  letter-spacing: 0.3px;
+}
+
+/* INTRODUCTION */
+
+.evisa-introduction {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  padding: 105px 7%;
+  max-width: 1450px;
+  margin: auto;
+  box-sizing: border-box;
+}
+
+.evisa-intro-heading h2,
+.evisa-documents-heading h2,
+.evisa-process-heading h2,
+.evisa-faq-heading h2,
+.evisa-official h2 {
+  margin: 0;
+  color: #174a43;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.evisa-intro-heading h2 em,
+.evisa-documents-heading h2 em,
+.evisa-process-heading h2 em,
+.evisa-faq-heading h2 em,
+.evisa-official h2 em {
+  display: block;
+  color: #789b8b;
+  font-weight: 500;
+}
+
+.evisa-intro-content {
+  padding-top: 30px;
+}
+
+.evisa-intro-content p {
+  margin: 0 0 20px;
+  color: #65746d;
+  font-size: 14px;
+  line-height: 1.95;
+}
+
+/* DOCUMENTS */
+
+.evisa-documents {
+  padding: 100px 7%;
+  background: #f5f8f4;
+  box-sizing: border-box;
+}
+
+.evisa-documents-heading {
+  max-width: 700px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.evisa-documents-heading > p {
+  margin-top: 20px;
+  color: #65746d;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.evisa-document-list {
+  max-width: 950px;
+  margin: auto;
+}
+
+.evisa-document-item {
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  gap: 20px;
+  padding: 26px 0;
+  border-bottom: 1px solid #dce6de;
+}
+
+.evisa-document-item > span {
+  color: #789b8b;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 25px;
+}
+
+.evisa-document-item h3 {
+  margin: 0 0 8px;
+  color: #174a43;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.evisa-document-item p {
+  margin: 0;
+  color: #65746d;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.evisa-disclaimer {
+  max-width: 950px;
+  margin: 30px auto 0;
+  color: #78877f;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* PROCESS */
+
+.evisa-process {
+  padding: 110px 7%;
+  box-sizing: border-box;
+}
+
+.evisa-process-heading {
+  max-width: 650px;
+  margin: 0 auto 65px;
+  text-align: center;
+}
+
+.evisa-process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.evisa-process-grid article {
+  padding: 25px 20px;
+  border-top: 2px solid #789b8b;
+  background: #f8faf7;
+}
+
+.evisa-process-grid article > span {
+  color: #789b8b;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 27px;
+}
+
+.evisa-process-grid h3 {
+  margin: 20px 0 12px;
+  color: #174a43;
+  font-size: 15px;
+}
+
+.evisa-process-grid p {
+  margin: 0;
+  color: #65746d;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* FAQ */
+
+.evisa-faq {
+  padding: 100px 7%;
+  background: #f5f8f4;
+  box-sizing: border-box;
+}
+
+.evisa-faq-heading {
+  max-width: 950px;
+  margin: 0 auto 45px;
+}
+
+.evisa-faq-list {
+  max-width: 950px;
+  margin: auto;
+}
+
+.evisa-faq-item {
+  padding: 22px 0;
+  border-bottom: 1px solid #dce6de;
+}
+
+.evisa-faq-item summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  color: #174a43;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.evisa-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.evisa-faq-icon {
+  color: #176457;
+  font-size: 22px;
+  font-weight: 400;
+  transition: transform 0.25s ease;
+}
+
+.evisa-faq-item[open] .evisa-faq-icon {
+  transform: rotate(45deg);
+}
+
+.evisa-faq-item > p {
+  max-width: 800px;
+  margin: 18px 0 0;
+  color: #65746d;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* OFFICIAL INFORMATION */
+
+.evisa-official {
+  padding: 75px 7%;
+  box-sizing: border-box;
+}
+
+.evisa-official > div {
+  max-width: 1050px;
+  margin: auto;
+  padding: 50px;
+  background: #174a43;
+}
+
+.evisa-official > div > span {
+  display: block;
+  margin-bottom: 20px;
+  color: #b9d9ce;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.evisa-official h2 {
+  color: #ffffff;
+}
+
+.evisa-official h2 em {
+  color: #b9d9ce;
+}
+
+.evisa-official p {
+  max-width: 650px;
+  margin: 20px 0 25px;
+  color: #d1e1da;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.evisa-official a {
+  display: inline-block;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid #b9d9ce;
+  padding-bottom: 6px;
+}
+
+.evisa-official a:hover {
+  color: #b9d9ce;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .evisa-process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .evisa-introduction {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 650px) {
+  .evisa-hero {
+    padding: 85px 6%;
+  }
+
+  .evisa-introduction {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 75px 6%;
+  }
+
+  .evisa-intro-content {
+    padding-top: 0;
+  }
+
+  .evisa-documents,
+  .evisa-process,
+  .evisa-faq {
+    padding: 75px 6%;
+  }
+
+  .evisa-process-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .evisa-document-item {
+    grid-template-columns: 40px 1fr;
+    gap: 12px;
+  }
+
+  .evisa-official {
+    padding: 55px 6%;
+  }
+
+  .evisa-official > div {
+    padding: 30px 22px;
+  }
+}

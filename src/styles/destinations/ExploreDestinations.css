@@ -1,0 +1,359 @@
+
+/* EXPLORE DESTINATIONS */
+
+.explore-destinations {
+  width: calc(100% - 48px);
+  margin: 24px auto;
+  padding: 100px 6%;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+/* HEADER */
+
+.explore-destinations-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 50px;
+  margin-bottom: 55px;
+}
+
+.explore-destinations-heading {
+  max-width: 700px;
+}
+
+.explore-destinations-label {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 12px;
+  color: #176457;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.3px;
+}
+
+.explore-destinations-label::after {
+  content: "";
+  width: 30px;
+  height: 2px;
+  background: #176457;
+}
+
+.explore-destinations-heading h2 {
+  color: #174a43;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(36px, 4.5vw, 53px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.explore-destinations-heading h2 em {
+  display: block;
+  color: #789b8b;
+  font-style: normal;
+}
+
+.explore-destinations-heading p {
+  max-width: 570px;
+  color: #65746d;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* SIDE INFORMATION */
+
+.explore-destinations-side {
+  width: 280px;
+  flex-shrink: 0;
+  padding: 25px 27px;
+  background: #f5f8f4;
+  border-left: 3px solid #176457;
+  box-sizing: border-box;
+}
+
+.explore-destinations-side > span {
+  color: #176457;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.explore-destinations-side h3 {
+  color: #174a43;
+  font-family: "Playfair Display", serif;
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 12px 0 20px;
+}
+
+.explore-destinations-side a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #174a43;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid #789b8b;
+  padding-bottom: 7px;
+  transition: 0.3s ease;
+}
+
+.explore-destinations-side a:hover {
+  color: #176457;
+  border-color: #176457;
+}
+
+/* DESTINATIONS GRID */
+
+.explore-destinations-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+/* DESTINATION CARD */
+
+.explore-destination-card {
+  min-width: 0;
+  background: #ffffff;
+  border: 1px solid #e6ece7;
+  overflow: hidden;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.explore-destination-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 38px rgba(23, 74, 67, 0.10);
+}
+
+/* CARD IMAGE */
+
+.explore-destination-image {
+  width: 100%;
+  height: 255px;
+  position: relative;
+  overflow: hidden;
+  background: #e5eee8;
+}
+
+.explore-destination-image::after {
+  content: "";
+  position: absolute;
+  inset: 45% 0 0;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(14, 38, 32, 0.38)
+  );
+  pointer-events: none;
+}
+
+.explore-destination-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.explore-destination-card:hover
+.explore-destination-image img {
+  transform: scale(1.055);
+}
+
+.explore-destination-region {
+  position: absolute;
+  z-index: 1;
+  left: 18px;
+  bottom: 18px;
+  padding: 8px 12px;
+  background: #174a43;
+  color: #ffffff;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+/* CARD CONTENT */
+
+.explore-destination-content {
+  padding: 27px 25px 29px;
+}
+
+.explore-destination-highlight {
+  display: inline-block;
+  color: #176457;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.explore-destination-content h3 {
+  color: #174a43;
+  font-family: "Playfair Display", serif;
+  font-size: 27px;
+  font-weight: 500;
+  margin: 0 0 13px;
+}
+
+.explore-destination-content p {
+  min-height: 86px;
+  color: #748078;
+  font-size: 12px;
+  line-height: 1.85;
+  margin: 0 0 24px;
+}
+
+/* CARD LINK */
+
+.explore-destination-content a {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  color: #174a43;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid #789b8b;
+  padding-bottom: 8px;
+  transition: 0.3s ease;
+}
+
+.explore-destination-content a:hover {
+  color: #176457;
+  border-color: #176457;
+}
+
+/* BOTTOM CTA */
+
+.explore-destinations-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin-top: 55px;
+  padding: 30px 0;
+  border-top: 1px solid #e5ebe5;
+  border-bottom: 1px solid #e5ebe5;
+}
+
+.explore-destinations-bottom > div > span {
+  color: #176457;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.explore-destinations-bottom p {
+  max-width: 550px;
+  color: #65746d;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 10px 0 0;
+}
+
+.explore-destinations-bottom > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  padding: 16px 23px;
+  background: #174a43;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: 0.3s ease;
+}
+
+.explore-destinations-bottom > a:hover {
+  background: #176457;
+}
+
+/* DISCLAIMER */
+
+.explore-destinations-disclaimer {
+  max-width: 850px;
+  margin: 25px auto 0;
+  color: #89958d;
+  font-size: 10px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+  .explore-destinations-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .explore-destinations-side {
+    width: 100%;
+  }
+
+  .explore-destinations-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .explore-destination-content p {
+    min-height: 100px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .explore-destinations {
+    width: calc(100% - 24px);
+    margin: 12px auto;
+    padding: 70px 6%;
+  }
+
+  .explore-destinations-heading h2 {
+    font-size: 38px;
+  }
+
+  .explore-destinations-heading p {
+    font-size: 13px;
+  }
+
+  .explore-destinations-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .explore-destination-image {
+    height: 235px;
+  }
+
+  .explore-destination-content {
+    padding: 24px 22px;
+  }
+
+  .explore-destination-content h3 {
+    font-size: 25px;
+  }
+
+  .explore-destination-content p {
+    min-height: auto;
+  }
+
+  .explore-destinations-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .explore-destinations-bottom > a {
+    white-space: normal;
+  }
+}

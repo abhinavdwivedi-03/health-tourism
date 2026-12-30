@@ -1,0 +1,205 @@
+
+.globe-visual {
+  position: relative;
+  width: 100%;
+  max-width: 580px;
+  min-height: 530px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.globe-sphere {
+  position: relative;
+  width: min(100%, 490px);
+  aspect-ratio: 1;
+}
+
+.globe-svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  filter: drop-shadow(0 20px 30px rgba(23, 74, 67, 0.10));
+}
+
+.india-label {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, 30px);
+  color: #183C4C;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.globe-card {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 215px;
+  padding: 15px 17px;
+  background: #FFFFFF;
+  border: 1px solid rgba(229, 233, 227, 0.9);
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(23, 74, 67, 0.10);
+  animation: globeFloat 5s ease-in-out infinite;
+}
+
+.globe-card-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.globe-card strong {
+  color: #183C4C;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.globe-card span {
+  color: #788781;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.card-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+
+.card-icon svg {
+  width: 21px;
+  height: 21px;
+  stroke: #183C4C;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.card-icon.yellow {
+  background: #FFF2D5;
+}
+
+.card-icon.mint {
+  background: #DFF5EB;
+}
+
+.card-icon.pink {
+  background: #FCE7E3;
+}
+
+.visa-card {
+  top: 55px;
+  left: -5px;
+  animation-delay: 0s;
+}
+
+.pickup-card {
+  top: 205px;
+  right: -25px;
+  animation-delay: 1s;
+}
+
+.appointment-card {
+  bottom: 55px;
+  left: -15px;
+  animation-delay: 2s;
+}
+
+@keyframes globeFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@media (max-width: 1100px) {
+  .globe-visual {
+    max-width: 500px;
+    min-height: 470px;
+  }
+
+  .globe-sphere {
+    width: 420px;
+  }
+
+  .globe-card {
+    min-width: 195px;
+    padding: 12px;
+  }
+
+  .pickup-card {
+    right: -5px;
+  }
+}
+
+@media (max-width: 600px) {
+  .globe-visual {
+    min-height: 380px;
+    max-width: 440px;
+  }
+
+  .globe-sphere {
+    width: 340px;
+  }
+
+  .globe-card {
+    min-width: auto;
+    padding: 9px 11px;
+    gap: 8px;
+    border-radius: 13px;
+  }
+
+  .globe-card strong {
+    font-size: 10px;
+  }
+
+  .globe-card span {
+    font-size: 8px;
+  }
+
+  .card-icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .card-icon svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .visa-card {
+    top: 15px;
+    left: 0;
+  }
+
+  .pickup-card {
+    top: 160px;
+    right: 0;
+  }
+
+  .appointment-card {
+    bottom: 15px;
+    left: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .globe-card {
+    animation: none;
+  }
+}

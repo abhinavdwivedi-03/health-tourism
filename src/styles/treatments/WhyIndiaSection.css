@@ -1,0 +1,261 @@
+
+/* =================================
+   WHY INDIA SECTION
+================================= */
+
+.why-india-section {
+  width: 100%;
+  padding: 0 3% 30px;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+.why-india-container {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 75px;
+  align-items: center;
+  padding: 85px 6%;
+  background: #174a43;
+  box-sizing: border-box;
+}
+
+/* =================================
+   LEFT INTRO
+================================= */
+
+.why-india-intro {
+  max-width: 510px;
+}
+
+.why-india-label {
+  display: inline-block;
+  color: #bfe9df;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.why-india-label::after {
+  content: "";
+  display: block;
+  width: 30px;
+  height: 2px;
+  margin-top: 10px;
+  background: #bfe9df;
+}
+
+.why-india-intro h2 {
+  color: #ffffff;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(36px, 4.2vw, 51px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 23px 0;
+}
+
+.why-india-intro h2 em {
+  display: block;
+  color: #bfe9df;
+  font-style: normal;
+}
+
+.why-india-intro > p {
+  max-width: 470px;
+  color: #d0e0d9;
+  font-size: 13px;
+  line-height: 1.95;
+  margin: 0 0 30px;
+}
+
+/* =================================
+   CTA BUTTON
+================================= */
+
+.why-india-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  padding: 16px 24px;
+  background: #dceee6;
+  border: 1px solid #dceee6;
+  color: #174a43;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.why-india-button:hover,
+.why-india-button:hover span {
+  background: #176457;
+  border-color: #176457;
+  color: #ffffff;
+}
+
+/* =================================
+   PERSONAL NOTE
+================================= */
+
+.why-india-note {
+  margin-top: 55px;
+  padding-top: 23px;
+  border-top: 1px solid rgba(191, 233, 223, 0.3);
+}
+
+.why-india-note span {
+  color: #bfe9df;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+.why-india-note p {
+  color: #c7ddd4;
+  font-size: 12px;
+  line-height: 1.8;
+  margin: 10px 0 0;
+}
+
+/* =================================
+   RIGHT BENEFITS AREA
+================================= */
+
+.why-india-benefits {
+  width: 100%;
+  border-top: 1px solid rgba(191, 233, 223, 0.3);
+}
+
+.why-india-benefits-heading {
+  padding: 0 5px 22px;
+}
+
+.why-india-benefits-heading span {
+  color: #bfe9df;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.why-india-benefits-heading p {
+  color: #c7ddd4;
+  font-size: 12px;
+  margin: 8px 0 0;
+}
+
+/* =================================
+   BENEFIT ROWS
+================================= */
+
+.why-india-benefit {
+  display: grid;
+  grid-template-columns: 1fr 25px;
+  align-items: center;
+  gap: 20px;
+  padding: 26px 5px;
+  border-bottom: 1px solid rgba(191, 233, 223, 0.3);
+  transition:
+    padding 0.3s ease,
+    background 0.3s ease;
+}
+
+.why-india-benefit:hover {
+  padding-left: 15px;
+  padding-right: 15px;
+  background: rgba(255, 255, 255, 0.045);
+}
+
+.why-india-benefit-content h3 {
+  color: #ffffff;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 0 0 9px;
+}
+
+.why-india-benefit-content p {
+  color: #c7ddd4;
+  font-size: 12px;
+  line-height: 1.85;
+  margin: 0;
+}
+
+.why-india-arrow {
+  color: #bfe9df;
+  font-size: 19px;
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.why-india-benefit:hover .why-india-arrow {
+  color: #ffffff;
+  transform: translate(3px, -3px);
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 1000px) {
+  .why-india-container {
+    grid-template-columns: 1fr;
+    gap: 55px;
+    padding: 75px 6%;
+  }
+
+  .why-india-intro {
+    max-width: 680px;
+  }
+
+  .why-india-note {
+    margin-top: 35px;
+  }
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 600px) {
+  .why-india-section {
+    padding: 0 4% 20px;
+  }
+
+  .why-india-container {
+    padding: 60px 7%;
+    gap: 45px;
+  }
+
+  .why-india-intro h2 {
+    font-size: 37px;
+  }
+
+  .why-india-intro > p {
+    font-size: 13px;
+  }
+
+  .why-india-benefit {
+    grid-template-columns: 1fr 20px;
+    gap: 12px;
+    padding: 23px 3px;
+  }
+
+  .why-india-benefit-content h3 {
+    font-size: 19px;
+  }
+
+  .why-india-benefit-content p {
+    font-size: 12px;
+  }
+
+  .why-india-benefits-heading {
+    padding-bottom: 18px;
+  }
+}

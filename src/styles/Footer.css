@@ -1,0 +1,179 @@
+
+/* =================================
+   AUREVIA FOOTER
+================================= */
+
+.site-footer {
+  width: 100%;
+  padding: 75px 7% 0;
+  background: #153e38;
+  color: #ffffff;
+}
+
+/* MAIN FOOTER */
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr 1fr 1fr;
+  gap: 55px;
+  padding-bottom: 65px;
+}
+
+/* BRAND */
+
+.footer-brand {
+  max-width: 340px;
+}
+
+.footer-logo {
+  display: inline-block;
+  color: #ffffff;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 35px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-decoration: none;
+}
+
+.footer-brand-tag {
+  display: block;
+  margin-top: 7px;
+  color: #b5c9c1;
+  font-size: 9px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.footer-brand p {
+  margin: 25px 0;
+  color: #c1d0ca;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.footer-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  padding: 13px 19px;
+  border: 1px solid #a7c2b7;
+  border-radius: 5px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer-cta:hover {
+  background: #ffffff;
+  color: #153e38;
+}
+
+.footer-cta span {
+  font-size: 16px;
+}
+
+/* FOOTER LINKS */
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 17px;
+}
+
+.footer-column h3 {
+  margin: 7px 0 12px;
+  color: #ffffff;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.footer-column a {
+  color: #c1d0ca;
+  font-size: 12px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-column a:hover {
+  color: #ffffff;
+}
+
+/* BOTTOM */
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 23px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.17);
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: #b5c9c1;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.footer-bottom-note {
+  text-align: right;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .footer-main {
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 40px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+    max-width: 500px;
+  }
+}
+
+@media (max-width: 650px) {
+  .site-footer {
+    padding: 55px 7% 0;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px 25px;
+    padding-bottom: 45px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-column h3 {
+    font-size: 17px;
+  }
+
+  .footer-column {
+    gap: 15px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .footer-bottom-note {
+    text-align: left;
+  }
+}
+
+@media (max-width: 400px) {
+  .footer-main {
+    grid-template-columns: 1fr;
+  }
+}

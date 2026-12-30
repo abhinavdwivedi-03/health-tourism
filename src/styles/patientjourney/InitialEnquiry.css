@@ -1,0 +1,269 @@
+
+/* INITIAL ENQUIRY SECTION */
+
+.initial-enquiry {
+  width: 100%;
+  padding: 115px 7% 55px;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+.initial-enquiry-container {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 95px;
+  align-items: start;
+}
+
+/* LEFT INTRO */
+
+.initial-enquiry-intro {
+  max-width: 510px;
+  padding-top: 35px;
+}
+
+.initial-enquiry-label {
+  display: inline-block;
+  color: #176457;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+.initial-enquiry-intro h2 {
+  color: #174a43;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(38px, 4.2vw, 54px);
+  font-weight: 500;
+  line-height: 1.18;
+  margin: 0 0 25px;
+}
+
+.initial-enquiry-intro h2 em {
+  display: block;
+  color: #789b8b;
+  font-style: normal;
+}
+
+.initial-enquiry-intro > p {
+  color: #65746d;
+  font-size: 13px;
+  line-height: 1.95;
+  margin: 0 0 32px;
+}
+
+/* BUTTON */
+
+.initial-enquiry-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 25px;
+  padding: 16px 24px;
+  background: #174a43;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.initial-enquiry-button:hover {
+  background: #176457;
+  transform: translateY(-3px);
+}
+
+/* NOTE */
+
+.initial-enquiry-note {
+  margin-top: 55px;
+  padding: 23px 0 0;
+  border-top: 1px solid #e5ebe5;
+}
+
+.initial-enquiry-note span {
+  color: #176457;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+.initial-enquiry-note p {
+  max-width: 390px;
+  color: #748078;
+  font-size: 12px;
+  line-height: 1.85;
+  margin: 11px 0 0;
+}
+
+/* PROCESS AREA */
+
+.initial-enquiry-process {
+  width: 100%;
+}
+
+.initial-enquiry-process-heading {
+  padding-bottom: 22px;
+  border-bottom: 1px solid #dfe8e1;
+}
+
+.initial-enquiry-process-heading span {
+  color: #176457;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.initial-enquiry-process-heading p {
+  color: #89958d;
+  font-size: 12px;
+  margin: 9px 0 0;
+}
+
+/* STEPS */
+
+.initial-enquiry-steps {
+  position: relative;
+}
+
+.initial-enquiry-step {
+  position: relative;
+  display: grid;
+  grid-template-columns: 58px 1fr;
+  gap: 22px;
+  padding: 30px 10px 30px 0;
+  border-bottom: 1px solid #e5ebe5;
+  transition: background 0.3s ease, padding 0.3s ease;
+}
+
+.initial-enquiry-step:hover {
+  background: #f5f8f4;
+  padding-left: 12px;
+}
+
+.initial-enquiry-step-number {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #d5e4db;
+  border-radius: 50%;
+  color: #176457;
+  font-family: "Playfair Display", serif;
+  font-size: 15px;
+  background: #f5f8f4;
+  flex-shrink: 0;
+}
+
+.initial-enquiry-step-content {
+  padding-top: 2px;
+}
+
+.initial-enquiry-step-detail {
+  color: #789b8b;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.initial-enquiry-step-content h3 {
+  color: #174a43;
+  font-family: "Playfair Display", serif;
+  font-size: 21px;
+  font-weight: 500;
+  margin: 9px 0 10px;
+}
+
+.initial-enquiry-step-content p {
+  max-width: 490px;
+  color: #748078;
+  font-size: 12px;
+  line-height: 1.85;
+  margin: 0;
+}
+
+/* BOTTOM NOTE */
+
+.initial-enquiry-bottom {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 25px;
+  margin-top: 70px;
+  padding-top: 25px;
+  border-top: 1px solid #e5ebe5;
+}
+
+.initial-enquiry-bottom span {
+  color: #176457;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  white-space: nowrap;
+  padding-top: 2px;
+}
+
+.initial-enquiry-bottom p {
+  max-width: 750px;
+  margin: 0;
+  color: #89958d;
+  font-size: 10px;
+  line-height: 1.9;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+  .initial-enquiry-container {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .initial-enquiry-intro {
+    max-width: 680px;
+    padding-top: 0;
+  }
+
+  .initial-enquiry-note {
+    max-width: 500px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .initial-enquiry {
+    padding: 75px 6% 35px;
+  }
+
+  .initial-enquiry-intro h2 {
+    font-size: 39px;
+  }
+
+  .initial-enquiry-step {
+    grid-template-columns: 43px 1fr;
+    gap: 14px;
+    padding: 24px 0;
+  }
+
+  .initial-enquiry-step:hover {
+    padding-left: 6px;
+  }
+
+  .initial-enquiry-step-number {
+    width: 39px;
+    height: 39px;
+    font-size: 13px;
+  }
+
+  .initial-enquiry-step-content h3 {
+    font-size: 19px;
+  }
+
+  .initial-enquiry-bottom {
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 45px;
+  }
+}

@@ -1,0 +1,150 @@
+/* ASSISTANCE OPTIONS */
+
+.assistance-options {
+  width: calc(100% - 48px);
+  margin: 25px auto;
+  padding: 95px 7%;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+/* HEADING */
+
+.assistance-options-heading {
+  max-width: 680px;
+  margin-bottom: 60px;
+}
+
+.assistance-options-heading > span {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 12px;
+  color: #176457;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.assistance-options-heading > span::after {
+  content: "";
+  width: 30px;
+  height: 2px;
+  background: #789b8b;
+}
+
+.assistance-options-heading h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(36px, 4.5vw, 52px);
+  font-weight: 500;
+  line-height: 1.2;
+  color: #174a43;
+  margin: 20px 0;
+}
+
+.assistance-options-heading h2 em {
+  display: block;
+  color: #789b8b;
+  font-style: normal;
+}
+
+.assistance-options-heading p {
+  color: #65746d;
+  font-size: 14px;
+  line-height: 1.9;
+  max-width: 570px;
+  margin: 0;
+}
+
+/* GRID */
+
+.assistance-options-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+}
+
+/* CARDS */
+
+.assistance-option-card {
+  min-height: 290px;
+  padding: 30px 25px;
+  background: #f5f8f4;
+  border: 1px solid #e6ece6;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  transition: 0.3s ease;
+}
+
+.assistance-option-card:hover {
+  background: #eaf2ed;
+  border-color: #c8d9ce;
+  transform: translateY(-5px);
+}
+
+/* ICON */
+
+.assistance-option-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  color: #176457;
+  font-size: 25px;
+  margin-bottom: 38px;
+}
+
+/* TEXT */
+
+.assistance-option-card h3 {
+  color: #174a43;
+  font-family: "Playfair Display", serif;
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 1.35;
+  margin: 0 0 13px;
+}
+
+.assistance-option-card p {
+  color: #748078;
+  font-size: 12px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+  .assistance-options-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .assistance-options {
+    width: calc(100% - 24px);
+    padding: 65px 6%;
+  }
+
+  .assistance-options-heading {
+    margin-bottom: 40px;
+  }
+
+  .assistance-options-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .assistance-option-card {
+    min-height: 250px;
+    padding: 27px 23px;
+  }
+
+  .assistance-option-icon {
+    margin-bottom: 28px;
+  }
+}

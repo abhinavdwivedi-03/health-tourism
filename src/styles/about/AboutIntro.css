@@ -1,0 +1,140 @@
+
+/* ==============================
+   ABOUT INTRO
+================================ */
+
+.about-intro {
+  width: 100%;
+  padding: 115px 7% 55px;
+  display: grid;
+  grid-template-columns: 1fr 0.88fr;
+  column-gap: 100px;
+  row-gap: 75px;
+  background: #ffffff;
+}
+
+/* LEFT CONTENT */
+
+.about-intro-left {
+  max-width: 680px;
+}
+
+.about-intro-label {
+  color: var(--color-secondary);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  margin: 0 0 27px;
+}
+
+.about-intro-left h2 {
+  color: var(--color-primary);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(42px, 4.4vw, 62px);
+  font-weight: 500;
+  line-height: 1.17;
+  letter-spacing: -1.5px;
+  margin: 0;
+}
+
+.about-intro-left h2 span {
+  color: var(--color-secondary);
+}
+
+/* RIGHT CONTENT */
+
+.about-intro-right {
+  max-width: 560px;
+  padding-top: 43px;
+}
+
+.about-intro-right p {
+  color: var(--color-muted);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.95;
+  margin: 0 0 21px;
+}
+
+.about-intro-right .about-intro-lead {
+  color: var(--color-primary);
+  font-size: 17px;
+  line-height: 1.8;
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+/* BOTTOM INFORMATION */
+
+.about-intro-bottom {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-top: 23px;
+  border-top: 1px solid var(--color-border);
+  color: var(--color-secondary);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .about-intro {
+    column-gap: 50px;
+    padding: 90px 6% 45px;
+  }
+
+  .about-intro-left h2 {
+    font-size: 46px;
+  }
+
+  .about-intro-right {
+    padding-top: 35px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .about-intro {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 70px 6% 38px;
+  }
+
+  .about-intro-left h2 {
+    font-size: clamp(38px, 10vw, 46px);
+    line-height: 1.2;
+    letter-spacing: -0.8px;
+  }
+
+  .about-intro-label {
+    margin-bottom: 20px;
+  }
+
+  .about-intro-right {
+    padding-top: 0;
+  }
+
+  .about-intro-right p {
+    font-size: 14px;
+    line-height: 1.85;
+  }
+
+  .about-intro-right .about-intro-lead {
+    font-size: 16px;
+  }
+
+  .about-intro-bottom {
+    grid-column: 1;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 13px;
+    padding-top: 20px;
+    font-size: 9px;
+  }
+}

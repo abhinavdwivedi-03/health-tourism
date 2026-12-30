@@ -1,0 +1,320 @@
+
+/* ACCOMMODATION & STAY PAGE */
+
+.accommodation-stay-page {
+  width: 100%;
+  background: #ffffff;
+  color: #263b34;
+  overflow: hidden;
+}
+
+
+/* HERO */
+
+.accommodation-stay-hero {
+  width: 100%;
+  min-height: 510px;
+  padding: 120px 7%;
+  display: flex;
+  align-items: center;
+  background: #f1f5ef;
+  box-sizing: border-box;
+}
+
+.accommodation-stay-hero-content {
+  max-width: 790px;
+}
+
+.accommodation-stay-label {
+  color: #176457;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.accommodation-stay-hero h1 {
+  margin: 25px 0;
+  color: #174a43;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(42px, 5.5vw, 68px);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.accommodation-stay-hero h1 em {
+  display: block;
+  color: #789b8b;
+  font-weight: 400;
+}
+
+.accommodation-stay-hero p {
+  max-width: 620px;
+  color: #65746d;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+
+/* INTRODUCTION */
+
+.accommodation-stay-intro {
+  padding: 110px 7%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 90px;
+  align-items: start;
+  background: #ffffff;
+}
+
+.accommodation-stay-intro-heading > span,
+.accommodation-stay-section-heading > span,
+.accommodation-stay-considerations-heading > span,
+.accommodation-stay-faq-heading > span {
+  color: #176457;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.8px;
+}
+
+.accommodation-stay-intro h2,
+.accommodation-stay-section-heading h2,
+.accommodation-stay-considerations-heading h2,
+.accommodation-stay-faq-heading h2 {
+  margin: 20px 0 0;
+  color: #174a43;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(34px, 4vw, 48px);
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.accommodation-stay-intro h2 em,
+.accommodation-stay-section-heading h2 em,
+.accommodation-stay-considerations-heading h2 em,
+.accommodation-stay-faq-heading h2 em {
+  color: #789b8b;
+  font-weight: 400;
+}
+
+.accommodation-stay-intro-text {
+  padding-top: 20px;
+}
+
+.accommodation-stay-intro-text p {
+  margin: 0 0 22px;
+  color: #65746d;
+  font-size: 14px;
+  line-height: 1.95;
+}
+
+
+/* REQUIREMENTS */
+
+.accommodation-stay-requirements {
+  padding: 105px 7%;
+  background: #f5f8f4;
+}
+
+.accommodation-stay-section-heading {
+  max-width: 680px;
+  margin-bottom: 60px;
+}
+
+.accommodation-stay-section-heading > p,
+.accommodation-stay-considerations-heading > p {
+  margin-top: 20px;
+  color: #65746d;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.accommodation-stay-requirements-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 75px;
+}
+
+.accommodation-stay-requirement {
+  display: flex;
+  gap: 25px;
+  padding: 30px 0;
+  border-top: 1px solid #dce5dd;
+}
+
+.accommodation-stay-requirement > span {
+  color: #789b8b;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 22px;
+}
+
+.accommodation-stay-requirement h3 {
+  margin: 0 0 10px;
+  color: #174a43;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.accommodation-stay-requirement p {
+  max-width: 360px;
+  margin: 0;
+  color: #65746d;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+
+/* CONSIDERATIONS */
+
+.accommodation-stay-considerations {
+  padding: 110px 7%;
+  background: #ffffff;
+}
+
+.accommodation-stay-considerations-heading {
+  max-width: 700px;
+  margin-bottom: 60px;
+}
+
+.accommodation-stay-considerations-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 75px;
+  row-gap: 45px;
+}
+
+.accommodation-stay-considerations-grid > div {
+  padding-top: 23px;
+  border-top: 1px solid #dce5dd;
+}
+
+.accommodation-stay-considerations-grid h3 {
+  margin: 0 0 12px;
+  color: #174a43;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.accommodation-stay-considerations-grid p {
+  max-width: 400px;
+  margin: 0;
+  color: #65746d;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+
+/* FAQ */
+
+.accommodation-stay-faq {
+  padding: 105px 7%;
+  background: #f5f8f4;
+}
+
+.accommodation-stay-faq-heading {
+  margin-bottom: 50px;
+}
+
+.accommodation-stay-faq-list {
+  max-width: 900px;
+}
+
+.accommodation-stay-faq-item {
+  border-bottom: 1px solid #dce5dd;
+}
+
+.accommodation-stay-faq-item:first-child {
+  border-top: 1px solid #dce5dd;
+}
+
+.accommodation-stay-faq-item summary {
+  padding: 24px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  color: #174a43;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  list-style: none;
+}
+
+.accommodation-stay-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.accommodation-stay-faq-icon {
+  color: #176457;
+  font-size: 23px;
+  font-weight: 300;
+  transition: transform 0.2s ease;
+}
+
+.accommodation-stay-faq-item[open] .accommodation-stay-faq-icon {
+  transform: rotate(45deg);
+}
+
+.accommodation-stay-faq-item > p {
+  max-width: 750px;
+  margin: -5px 0 25px;
+  color: #65746d;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.accommodation-stay-disclaimer {
+  max-width: 900px;
+  margin-top: 45px;
+  color: #7a8981;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .accommodation-stay-hero {
+    min-height: 430px;
+    padding: 90px 6%;
+  }
+
+  .accommodation-stay-intro {
+    padding: 75px 6%;
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .accommodation-stay-requirements,
+  .accommodation-stay-considerations,
+  .accommodation-stay-faq {
+    padding: 75px 6%;
+  }
+
+  .accommodation-stay-requirements-list,
+  .accommodation-stay-considerations-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .accommodation-stay-hero h1 {
+    font-size: 40px;
+  }
+
+  .accommodation-stay-intro h2,
+  .accommodation-stay-section-heading h2,
+  .accommodation-stay-considerations-heading h2,
+  .accommodation-stay-faq-heading h2 {
+    font-size: 34px;
+  }
+
+  .accommodation-stay-faq-item summary {
+    font-size: 14px;
+  }
+
+}
+

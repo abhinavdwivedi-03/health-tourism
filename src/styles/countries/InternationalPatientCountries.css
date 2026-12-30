@@ -1,0 +1,383 @@
+
+/* INTERNATIONAL PATIENT COUNTRIES */
+
+.international-patient-countries {
+  width: 100%;
+  padding: 105px 7%;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+/* SECTION HEADER */
+
+.international-countries-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 55px;
+  margin-bottom: 55px;
+}
+
+.international-countries-heading {
+  max-width: 680px;
+}
+
+.international-countries-heading > span {
+  display: inline-block;
+  position: relative;
+
+  color: #176457;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+
+  padding-bottom: 12px;
+}
+
+.international-countries-heading > span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 28px;
+  height: 2px;
+  background: #176457;
+}
+
+.international-countries-heading h2 {
+  color: #174a43;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(36px, 4.5vw, 53px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.international-countries-heading h2 em {
+  display: block;
+  color: #789b8b;
+  font-style: normal;
+}
+
+.international-countries-heading p {
+  max-width: 570px;
+  color: #65746d;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* SIDE NOTE */
+
+.international-countries-side-note {
+  width: 265px;
+  flex-shrink: 0;
+  padding: 26px;
+  background: #f5f8f4;
+  border-left: 3px solid #176457;
+  box-sizing: border-box;
+}
+
+.international-countries-side-note > span {
+  color: #176457;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.international-countries-side-note h3 {
+  color: #174a43;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 12px 0;
+}
+
+.international-countries-side-note p {
+  color: #65746d;
+  font-size: 12px;
+  line-height: 1.8;
+  margin: 0 0 19px;
+}
+
+.international-countries-side-note > a {
+  display: inline-block;
+  color: #174a43;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid #789b8b;
+  padding-bottom: 6px;
+  transition: 0.3s ease;
+}
+
+.international-countries-side-note > a:hover {
+  color: #789b8b;
+}
+
+/* COUNTRY GRID */
+
+.international-countries-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+/* COUNTRY CARD */
+
+.international-country-card {
+  min-width: 0;
+  min-height: 255px;
+  padding: 28px;
+  background: #f7f9f6;
+  border: 1px solid #e6ece6;
+
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.international-country-card:hover {
+  background: #f0f5ef;
+  border-color: #cbdcd1;
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(23, 74, 67, 0.07);
+}
+
+/* CARD TOP */
+
+.international-country-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 27px;
+}
+
+.international-country-identity {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.international-country-flag {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #ffffff;
+  border: 1px solid #e7ece6;
+  border-radius: 50%;
+
+  font-size: 21px;
+}
+
+.international-country-code {
+  color: #174a43;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.international-country-region {
+  color: #789b8b;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+  text-align: right;
+}
+
+/* CARD CONTENT */
+
+.international-country-card h3 {
+  color: #174a43;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 23px;
+  font-weight: 500;
+  line-height: 1.3;
+  margin: 0 0 12px;
+}
+
+.international-country-card p {
+  color: #65746d;
+  font-size: 12px;
+  line-height: 1.8;
+  margin: 0 0 22px;
+}
+
+/* CARD LINK */
+
+.international-country-card > a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  align-self: flex-start;
+  margin-top: auto;
+  padding-bottom: 7px;
+
+  border-bottom: 1px solid #789b8b;
+  color: #174a43;
+
+  font-size: 10px;
+  font-weight: 700;
+  text-decoration: none;
+
+  transition: 0.3s ease;
+}
+
+.international-country-card > a:hover {
+  color: #789b8b;
+  border-color: #176457;
+}
+
+/* SECTION FOOTER */
+
+.international-countries-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+
+  margin-top: 50px;
+  padding-top: 27px;
+  border-top: 1px solid #e5ebe5;
+}
+
+.international-countries-footer-label {
+  color: #176457;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+.international-countries-footer p {
+  max-width: 600px;
+  color: #65746d;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 9px 0 0;
+}
+
+.international-countries-footer > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+
+  padding: 15px 22px;
+  background: #174a43;
+  color: #ffffff;
+
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+
+  transition: background 0.3s ease;
+}
+
+.international-countries-footer > a:hover {
+  background: #176457;
+}
+
+/* DISCLAIMER */
+
+.international-countries-disclaimer {
+  max-width: 850px;
+  color: #89958d;
+  font-size: 10px;
+  line-height: 1.8;
+  text-align: center;
+  margin: 25px auto 0;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+
+  .international-countries-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 35px;
+  }
+
+  .international-countries-side-note {
+    width: 100%;
+  }
+
+  .international-countries-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  .international-patient-countries {
+    padding: 75px 6%;
+  }
+
+  .international-countries-heading h2 {
+    font-size: 39px;
+  }
+
+  .international-countries-heading p {
+    font-size: 13px;
+  }
+
+  .international-countries-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .international-country-card {
+    min-height: 235px;
+    padding: 25px 23px;
+  }
+
+  .international-country-card h3 {
+    font-size: 22px;
+  }
+
+  .international-countries-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+  }
+
+  .international-countries-footer > a {
+    width: 100%;
+    justify-content: space-between;
+    box-sizing: border-box;
+  }
+
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+  .international-countries-heading h2 {
+    font-size: 34px;
+  }
+
+  .international-country-top {
+    align-items: flex-start;
+  }
+
+  .international-country-region {
+    font-size: 8px;
+  }
+
+}

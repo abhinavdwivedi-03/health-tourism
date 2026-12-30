@@ -1,0 +1,294 @@
+
+/* APPOINTMENT COORDINATION */
+
+.appointment-coordination {
+  width: 100%;
+  padding: 110px 7% 45px;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+/* HEADER */
+
+.appointment-coordination-header {
+  max-width: 730px;
+  margin-bottom: 60px;
+}
+
+.appointment-coordination-header > span {
+  color: #176457;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.2px;
+}
+
+.appointment-coordination-header h2 {
+  color: #174a43;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(37px, 4.5vw, 53px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.appointment-coordination-header h2 em {
+  display: block;
+  color: #789b8b;
+  font-style: normal;
+}
+
+.appointment-coordination-header > p {
+  max-width: 590px;
+  color: #65746d;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* MAIN LAYOUT */
+
+.appointment-coordination-main {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 65px;
+  align-items: center;
+}
+
+/* VISUAL */
+
+.appointment-coordination-visual {
+  position: relative;
+  width: 100%;
+  height: 480px;
+}
+
+.appointment-coordination-visual > img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+.appointment-visual-card {
+  position: absolute;
+  left: -30px;
+  bottom: 38px;
+  max-width: 260px;
+  padding: 23px 26px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(23, 74, 67, 0.12);
+}
+
+.appointment-visual-card > span {
+  color: #176457;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+
+.appointment-visual-card h3 {
+  color: #174a43;
+  font-family: "Playfair Display", serif;
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 10px 0 0;
+}
+
+.appointment-image-caption {
+  position: absolute;
+  right: 0;
+  bottom: -28px;
+  color: #789b8b;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+/* PROCESS STEPS */
+
+.appointment-coordination-steps {
+  width: 100%;
+  border-top: 1px solid #e5ebe5;
+}
+
+.appointment-coordination-step {
+  display: grid;
+  grid-template-columns: 43px 1fr 20px;
+  align-items: start;
+  gap: 17px;
+  padding: 25px 7px;
+  border-bottom: 1px solid #e5ebe5;
+  transition: 0.3s ease;
+}
+
+.appointment-coordination-step:hover {
+  padding-left: 15px;
+  background: #f5f8f4;
+}
+
+.appointment-step-number {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: #dceee6;
+  color: #174a43;
+  font-family: "Playfair Display", serif;
+  font-size: 14px;
+}
+
+.appointment-step-content h3 {
+  color: #174a43;
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  font-weight: 500;
+  margin: 3px 0 9px;
+}
+
+.appointment-step-content p {
+  color: #748078;
+  font-size: 12px;
+  line-height: 1.85;
+  margin: 0;
+}
+
+.appointment-step-arrow {
+  color: #789b8b;
+  font-size: 17px;
+  transition: 0.3s ease;
+}
+
+.appointment-coordination-step:hover .appointment-step-arrow {
+  color: #176457;
+  transform: translate(3px, -3px);
+}
+
+/* BOTTOM NOTE */
+
+.appointment-coordination-note {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin-top: 75px;
+  padding: 30px;
+  background: #f5f8f4;
+  border-left: 3px solid #176457;
+}
+
+.appointment-coordination-note > div {
+  max-width: 600px;
+}
+
+.appointment-coordination-note > div > span {
+  color: #176457;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+.appointment-coordination-note h3 {
+  color: #174a43;
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  font-weight: 500;
+  margin: 10px 0;
+}
+
+.appointment-coordination-note p {
+  color: #748078;
+  font-size: 12px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.appointment-coordination-note > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 22px;
+  background: #174a43;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: 0.3s ease;
+}
+
+.appointment-coordination-note > a:hover {
+  background: #176457;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+  .appointment-coordination-main {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .appointment-coordination-visual {
+    height: 450px;
+  }
+
+  .appointment-coordination-note {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .appointment-coordination {
+    padding: 75px 6% 30px;
+  }
+
+  .appointment-coordination-header h2 {
+    font-size: 39px;
+  }
+
+  .appointment-coordination-visual {
+    height: 340px;
+  }
+
+  .appointment-visual-card {
+    left: 10px;
+    bottom: 20px;
+    padding: 18px;
+  }
+
+  .appointment-visual-card h3 {
+    font-size: 18px;
+  }
+
+  .appointment-coordination-step {
+    grid-template-columns: 37px 1fr 15px;
+    gap: 12px;
+    padding: 21px 0;
+  }
+
+  .appointment-step-number {
+    width: 35px;
+    height: 35px;
+    font-size: 13px;
+  }
+
+  .appointment-step-content h3 {
+    font-size: 18px;
+  }
+
+  .appointment-coordination-note {
+    padding: 24px 20px;
+    margin-top: 50px;
+  }
+
+  .appointment-coordination-note > a {
+    white-space: normal;
+  }
+}

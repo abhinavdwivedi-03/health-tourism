@@ -1,0 +1,257 @@
+
+/* TRAVEL & ARRIVAL ASSISTANCE */
+
+.travel-arrival-section {
+  width: calc(100% - 48px);
+  margin: 24px auto;
+  padding: 90px 6% 35px;
+  background: #174a43;
+  box-sizing: border-box;
+}
+
+.travel-arrival-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 70px;
+  align-items: center;
+}
+
+/* LEFT VISUAL */
+
+.travel-arrival-visual {
+  position: relative;
+  width: 100%;
+  height: 650px;
+}
+
+.travel-arrival-visual > img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.travel-arrival-image-card {
+  position: absolute;
+  left: 0;
+  right: 25px;
+  bottom: 35px;
+  padding: 27px 30px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+
+.travel-arrival-image-card > span {
+  color: #176457;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.travel-arrival-image-card h3 {
+  color: #174a43;
+  font-family: "Playfair Display", serif;
+  font-size: 23px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 10px 0 0;
+}
+
+.travel-arrival-caption {
+  position: absolute;
+  right: 0;
+  bottom: -25px;
+  color: #bfe9df;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+/* RIGHT CONTENT */
+
+.travel-arrival-content {
+  width: 100%;
+  max-width: 650px;
+}
+
+.travel-arrival-label {
+  display: inline-block;
+  color: #bfe9df;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  padding-bottom: 9px;
+  border-bottom: 2px solid #789b8b;
+}
+
+.travel-arrival-content > h2 {
+  color: #ffffff;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(36px, 4.2vw, 51px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 21px 0;
+}
+
+.travel-arrival-content > h2 em {
+  display: block;
+  color: #bfe9df;
+  font-style: normal;
+}
+
+.travel-arrival-intro {
+  color: #d0e0d9;
+  font-size: 13px;
+  line-height: 1.9;
+  margin: 0 0 30px;
+}
+
+/* SERVICE LIST */
+
+.travel-arrival-services {
+  border-top: 1px solid rgba(191, 233, 223, 0.3);
+}
+
+.travel-arrival-service {
+  display: grid;
+  grid-template-columns: 45px 1fr;
+  gap: 17px;
+  align-items: start;
+  padding: 22px 0;
+  border-bottom: 1px solid rgba(191, 233, 223, 0.3);
+  transition: 0.3s ease;
+}
+
+.travel-arrival-service:hover {
+  padding-left: 8px;
+}
+
+.travel-arrival-service-icon {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(191, 233, 223, 0.15);
+  color: #bfe9df;
+  font-size: 20px;
+}
+
+.travel-arrival-service-content h3 {
+  color: #ffffff;
+  font-family: "Playfair Display", serif;
+  font-size: 19px;
+  font-weight: 500;
+  margin: 6px 0 8px;
+}
+
+.travel-arrival-service-content p {
+  color: #c7ddd4;
+  font-size: 12px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* BUTTON */
+
+.travel-arrival-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-top: 30px;
+  padding: 16px 24px;
+  background: #bfe9df;
+  color: #174a43;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.travel-arrival-button:hover {
+  background: #ffffff;
+  color: #174a43;
+  transform: translateY(-3px);
+}
+
+/* DISCLAIMER */
+
+.travel-arrival-note {
+  max-width: 950px;
+  margin: 65px auto 0;
+  padding-top: 23px;
+  border-top: 1px solid rgba(191, 233, 223, 0.3);
+  color: #c7ddd4;
+  font-size: 10px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+  .travel-arrival-container {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .travel-arrival-visual {
+    height: 520px;
+  }
+
+  .travel-arrival-content {
+    max-width: 100%;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .travel-arrival-section {
+    width: calc(100% - 24px);
+    margin: 12px auto;
+    padding: 65px 6% 30px;
+  }
+
+  .travel-arrival-visual {
+    height: 400px;
+  }
+
+  .travel-arrival-image-card {
+    right: 12px;
+    bottom: 20px;
+    padding: 20px;
+  }
+
+  .travel-arrival-image-card h3 {
+    font-size: 19px;
+  }
+
+  .travel-arrival-content > h2 {
+    font-size: 36px;
+  }
+
+  .travel-arrival-service {
+    grid-template-columns: 38px 1fr;
+    gap: 12px;
+    padding: 19px 0;
+  }
+
+  .travel-arrival-service-icon {
+    width: 37px;
+    height: 37px;
+    font-size: 17px;
+  }
+
+  .travel-arrival-service-content h3 {
+    font-size: 17px;
+  }
+
+  .travel-arrival-note {
+    margin-top: 45px;
+  }
+}

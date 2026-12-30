@@ -1,0 +1,401 @@
+
+/* =================================
+   NAVBAR MAIN WRAPPER
+================================= */
+
+.navbar-wrapper {
+  position: relative;
+  z-index: 1000;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+}
+
+/* =================================
+   TOP INFORMATION BAR
+================================= */
+
+.navbar-topbar {
+  width: 100%;
+  height: 37px;
+  background: #174a43;
+  color: #ffffff;
+}
+
+.navbar-topbar-inner {
+  width: 100%;
+  max-width: 1440px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar-topbar-left,
+.navbar-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.navbar-topbar-left span,
+.navbar-topbar-right span {
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.1px;
+}
+
+.navbar-topbar svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* =================================
+   MAIN NAVBAR
+================================= */
+
+.floating-navbar {
+  position: relative;
+  width: 100%;
+  max-width: 1440px;
+  min-height: 76px;
+  margin: 0 auto;
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  background: #ffffff;
+  border-bottom: 1px solid #e6e8e2;
+}
+
+/* =================================
+   BRAND / LOGO
+================================= */
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.navbar-logo-mark {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 41px;
+  height: 41px;
+  border-radius: 50%;
+  background: #174a43;
+  color: #ffffff;
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+  font-style: italic;
+  font-weight: 500;
+}
+
+.navbar-logo-mark::after {
+  content: "";
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 8px;
+  height: 8px;
+  border-top: 1px solid #dce9df;
+  border-right: 1px solid #dce9df;
+  transform: rotate(15deg);
+}
+
+.navbar-brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.brand-name {
+  color: #172d2a;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 26px;
+  font-weight: 500;
+  letter-spacing: -0.7px;
+  line-height: 1.05;
+}
+
+.brand-tagline {
+  margin-top: 3px;
+  color: #174a43;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+/* =================================
+   NAVIGATION LINKS
+================================= */
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(18px, 2.3vw, 34px);
+}
+
+.navbar-links a {
+  position: relative;
+  color: #1c302e;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.navbar-links a:hover {
+  color: #174a43;
+}
+
+.navbar-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -7px;
+  width: 0;
+  height: 1.5px;
+  background: #174a43;
+  transition: width 0.3s ease;
+}
+
+.navbar-links a:hover::after {
+  width: 100%;
+}
+
+/* =================================
+   GET ASSISTANCE BUTTON
+================================= */
+
+.navbar-contact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  min-height: 44px;
+  padding: 0 20px;
+  flex-shrink: 0;
+  border-radius: 9px;
+  background: #174a43;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.navbar-contact span {
+  font-size: 17px;
+  font-weight: 400;
+  transition: transform 0.3s ease;
+}
+
+.navbar-contact:hover {
+  background: #103b35;
+}
+
+.navbar-contact:hover span {
+  transform: translate(3px, -3px);
+}
+
+/* =================================
+   MOBILE MENU BUTTON
+================================= */
+
+.mobile-menu-button {
+  display: none;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #dce5df;
+  border-radius: 8px;
+  background: #ffffff;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.mobile-menu-button .bar {
+  width: 19px;
+  height: 2px;
+  border-radius: 5px;
+  background: #174a43;
+  transition: all 0.3s ease;
+}
+
+.mobile-menu-button.active .bar:first-child {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.mobile-menu-button.active .bar:nth-child(2) {
+  opacity: 0;
+}
+
+.mobile-menu-button.active .bar:last-child {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 1050px) {
+  .floating-navbar {
+    gap: 18px;
+  }
+
+  .navbar-links {
+    gap: 17px;
+  }
+
+  .navbar-links a {
+    font-size: 12px;
+  }
+
+  .navbar-contact {
+    padding: 0 15px;
+  }
+}
+
+/* =================================
+   MOBILE NAVIGATION
+================================= */
+
+@media (max-width: 800px) {
+  .navbar-topbar-inner {
+    padding: 0 4%;
+  }
+
+  .navbar-topbar-left span,
+  .navbar-topbar-right span {
+    font-size: 10px;
+  }
+
+  .floating-navbar {
+    min-height: 72px;
+    padding: 0 4%;
+    gap: 12px;
+  }
+
+  .mobile-menu-button {
+    display: flex;
+    margin-left: auto;
+    flex-shrink: 0;
+  }
+
+  .navbar-contact {
+    display: none;
+  }
+
+  .navbar-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    padding: 12px 5% 18px;
+    background: #ffffff;
+    border-bottom: 1px solid #e6e8e2;
+    box-shadow: 0 15px 25px rgba(23, 74, 67, 0.08);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .navbar-links.active {
+    display: flex;
+  }
+
+  .navbar-links a {
+    padding: 15px 5px;
+    border-bottom: 1px solid #edf0ec;
+    font-size: 13px;
+  }
+
+  .navbar-links a:last-child {
+    border-bottom: none;
+  }
+
+  .navbar-links a::after {
+    display: none;
+  }
+}
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 500px) {
+  .navbar-topbar {
+    height: 34px;
+  }
+
+  .navbar-topbar-inner {
+    padding: 0 4%;
+  }
+
+  .navbar-topbar-left,
+  .navbar-topbar-right {
+    gap: 5px;
+  }
+
+  .navbar-topbar-left span,
+  .navbar-topbar-right span {
+    font-size: 8px;
+  }
+
+  .navbar-topbar svg {
+    width: 12px;
+    height: 12px;
+  }
+
+  .floating-navbar {
+    min-height: 68px;
+  }
+
+  .navbar-logo-mark {
+    width: 37px;
+    height: 37px;
+    font-size: 22px;
+  }
+
+  .brand-name {
+    font-size: 23px;
+  }
+
+  .brand-tagline {
+    font-size: 8px;
+    letter-spacing: 1.4px;
+  }
+}
+
+@media (max-width: 360px) {
+  .navbar-topbar-right span {
+    font-size: 7px;
+  }
+
+  .navbar-topbar-left span {
+    font-size: 7px;
+  }
+}

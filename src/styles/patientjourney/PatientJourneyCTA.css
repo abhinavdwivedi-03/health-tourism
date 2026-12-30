@@ -1,0 +1,163 @@
+
+/* =================================
+   PATIENT JOURNEY FINAL CTA
+================================= */
+
+.patient-journey-cta {
+  width: 100%;
+  padding: 110px 7%;
+  background: #174a43;
+  box-sizing: border-box;
+}
+
+.patient-journey-cta-container {
+  max-width: 1050px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* HEADING */
+
+.patient-journey-cta-label {
+  display: inline-block;
+  margin-bottom: 25px;
+  color: #b9d9ce;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+
+.patient-journey-cta h2 {
+  margin: 0 auto 25px;
+  color: #ffffff;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(36px, 5vw, 61px);
+  font-weight: 500;
+  line-height: 1.18;
+}
+
+.patient-journey-cta h2 span {
+  display: block;
+  color: #b9d9ce;
+}
+
+.patient-journey-cta-container > p {
+  max-width: 700px;
+  margin: 0 auto;
+  color: #d1e1da;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* BUTTONS */
+
+.patient-journey-cta-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 38px;
+}
+
+.patient-journey-cta-primary,
+.patient-journey-cta-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 54px;
+  padding: 0 27px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  transition: all 0.3s ease;
+}
+
+.patient-journey-cta-primary {
+  gap: 18px;
+  background: #b9d9ce;
+  color: #174a43;
+  border: 1px solid #b9d9ce;
+}
+
+.patient-journey-cta-primary span {
+  font-size: 17px;
+  transition: transform 0.3s ease;
+}
+
+.patient-journey-cta-primary:hover {
+  background: #ffffff;
+  color: #174a43;
+  border-color: #ffffff;
+}
+
+.patient-journey-cta-primary:hover span {
+  transform: translate(3px, -3px);
+}
+
+.patient-journey-cta-secondary {
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.patient-journey-cta-secondary:hover {
+  background: #ffffff;
+  color: #174a43;
+  border-color: #ffffff;
+}
+
+/* BOTTOM DETAILS */
+
+.patient-journey-cta-bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 75px;
+  padding-top: 25px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.patient-journey-cta-bottom span:not(.patient-journey-cta-dot) {
+  color: #c5d9d1;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+.patient-journey-cta-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #789b8b;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+  .patient-journey-cta {
+    padding: 80px 6%;
+  }
+
+  .patient-journey-cta-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .patient-journey-cta-primary,
+  .patient-journey-cta-secondary {
+    width: 100%;
+    max-width: 300px;
+    box-sizing: border-box;
+  }
+
+  .patient-journey-cta-bottom {
+    gap: 12px;
+    margin-top: 50px;
+  }
+
+  .patient-journey-cta-bottom span:not(.patient-journey-cta-dot) {
+    font-size: 8px;
+  }
+}

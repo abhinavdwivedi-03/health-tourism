@@ -1,0 +1,295 @@
+
+/* TRAVEL & ACCOMMODATION */
+
+.travel-accommodation {
+  width: 100%;
+  padding: 110px 7% 45px;
+  background: #f5f8f4;
+  box-sizing: border-box;
+}
+
+/* HEADER */
+
+.travel-accommodation-header {
+  max-width: 730px;
+  margin-bottom: 60px;
+}
+
+.travel-accommodation-header > span {
+  color: #176457;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.2px;
+}
+
+.travel-accommodation-header h2 {
+  color: #174a43;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(37px, 4.5vw, 53px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.travel-accommodation-header h2 em {
+  display: block;
+  color: #789b8b;
+  font-style: normal;
+}
+
+.travel-accommodation-header > p {
+  max-width: 590px;
+  color: #65746d;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* MAIN LAYOUT */
+
+.travel-accommodation-container {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 65px;
+  align-items: center;
+}
+
+/* IMAGE */
+
+.travel-accommodation-visual {
+  position: relative;
+  width: 100%;
+  height: 510px;
+}
+
+.travel-accommodation-visual > img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+.travel-accommodation-image-card {
+  position: absolute;
+  left: -30px;
+  bottom: 38px;
+  max-width: 270px;
+  padding: 24px 27px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(23, 74, 67, 0.12);
+}
+
+.travel-accommodation-image-card > span {
+  color: #176457;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+
+.travel-accommodation-image-card h3 {
+  color: #174a43;
+  font-family: "Playfair Display", serif;
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 10px 0 0;
+}
+
+.travel-accommodation-image-caption {
+  position: absolute;
+  right: 0;
+  bottom: -28px;
+  color: #789b8b;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+
+/* SERVICES */
+
+.travel-accommodation-services {
+  width: 100%;
+  border-top: 1px solid #dce5dc;
+}
+
+.travel-accommodation-service {
+  display: grid;
+  grid-template-columns: 46px 1fr;
+  align-items: start;
+  gap: 18px;
+  padding: 25px 7px;
+  border-bottom: 1px solid #dce5dc;
+  transition: 0.3s ease;
+}
+
+.travel-accommodation-service:hover {
+  padding-left: 15px;
+  background: rgba(220, 238, 230, 0.4);
+}
+
+/* SERVICE ICON */
+
+.travel-accommodation-icon {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #dceee6;
+  color: #174a43;
+  font-size: 20px;
+}
+
+/* SERVICE TEXT */
+
+.travel-accommodation-service-content > span {
+  color: #176457;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.travel-accommodation-service-content h3 {
+  color: #174a43;
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  font-weight: 500;
+  margin: 6px 0 9px;
+}
+
+.travel-accommodation-service-content p {
+  color: #748078;
+  font-size: 12px;
+  line-height: 1.85;
+  margin: 0;
+}
+
+/* BOTTOM NOTE */
+
+.travel-accommodation-note {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin-top: 75px;
+  padding: 30px;
+  background: #ffffff;
+  border-left: 3px solid #176457;
+}
+
+.travel-accommodation-note > div {
+  max-width: 610px;
+}
+
+.travel-accommodation-note > div > span {
+  color: #176457;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+.travel-accommodation-note h3 {
+  color: #174a43;
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  font-weight: 500;
+  margin: 10px 0;
+}
+
+.travel-accommodation-note p {
+  color: #748078;
+  font-size: 12px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* BUTTON */
+
+.travel-accommodation-note > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 22px;
+  background: #174a43;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: 0.3s ease;
+}
+
+.travel-accommodation-note > a:hover {
+  background: #176457;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+  .travel-accommodation-container {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .travel-accommodation-visual {
+    height: 450px;
+  }
+
+  .travel-accommodation-note {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .travel-accommodation {
+    padding: 75px 6% 30px;
+  }
+
+  .travel-accommodation-header h2 {
+    font-size: 39px;
+  }
+
+  .travel-accommodation-visual {
+    height: 340px;
+  }
+
+  .travel-accommodation-image-card {
+    left: 10px;
+    bottom: 20px;
+    padding: 18px;
+  }
+
+  .travel-accommodation-image-card h3 {
+    font-size: 18px;
+  }
+
+  .travel-accommodation-service {
+    grid-template-columns: 38px 1fr;
+    gap: 12px;
+    padding: 21px 0;
+  }
+
+  .travel-accommodation-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 17px;
+  }
+
+  .travel-accommodation-service-content h3 {
+    font-size: 18px;
+  }
+
+  .travel-accommodation-note {
+    padding: 24px 20px;
+    margin-top: 50px;
+  }
+
+  .travel-accommodation-note > a {
+    white-space: normal;
+  }
+}

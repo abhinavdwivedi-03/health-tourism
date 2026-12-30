@@ -1,0 +1,151 @@
+/* CONTACT SUPPORT SECTION */
+
+.contact-support {
+  width: 100%;
+  min-height: 440px;
+  padding: 85px 7%;
+  background: #174a43;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* CONTENT */
+
+.contact-support-content {
+  max-width: 650px;
+  position: relative;
+  z-index: 2;
+}
+
+.contact-support-content > span {
+  color: #ee9b8e;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.contact-support-content h2 {
+  color: #f5f8f4;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(36px, 4.5vw, 55px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 22px 0;
+}
+
+.contact-support-content h2 em {
+  color: #bfe9df;
+  font-weight: 400;
+}
+
+.contact-support-content p {
+  color: #d1e0d9;
+  font-size: 14px;
+  line-height: 1.9;
+  max-width: 540px;
+  margin-bottom: 30px;
+}
+
+/* BUTTON */
+
+.contact-support-content a {
+  display: inline-flex;
+  align-items: center;
+  gap: 35px;
+  padding: 16px 24px;
+  background: #bfe9df;
+  color: #174a43;
+  font-size: 13px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.contact-support-content a:hover {
+  background: #ee6c5b;
+  color: #ffffff;
+}
+
+/* DECORATION */
+
+.contact-support-decoration {
+  width: 360px;
+  height: 360px;
+  flex-shrink: 0;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.support-circle {
+  position: absolute;
+  border: 1px solid rgba(191, 233, 223, 0.3);
+  border-radius: 50%;
+}
+
+.support-circle-one {
+  width: 170px;
+  height: 170px;
+}
+
+.support-circle-two {
+  width: 260px;
+  height: 260px;
+}
+
+.support-circle-three {
+  width: 350px;
+  height: 350px;
+}
+
+.contact-support-decoration > span {
+  color: #bfe9df;
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+  letter-spacing: 5px;
+  z-index: 1;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .contact-support {
+    padding: 75px 6%;
+  }
+
+  .contact-support-decoration {
+    width: 250px;
+    height: 250px;
+  }
+
+  .support-circle-one {
+    width: 120px;
+    height: 120px;
+  }
+
+  .support-circle-two {
+    width: 190px;
+    height: 190px;
+  }
+
+  .support-circle-three {
+    width: 250px;
+    height: 250px;
+  }
+}
+
+@media (max-width: 650px) {
+  .contact-support {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 70px 6%;
+  }
+
+  .contact-support-decoration {
+    align-self: center;
+  }
+}

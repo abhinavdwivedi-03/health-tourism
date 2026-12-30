@@ -1,0 +1,299 @@
+
+/* =================================
+   POPULAR TREATMENTS WRAPPER
+================================= */
+
+.popular-treatments-wrapper {
+  width: 100%;
+  padding: 0 3% 30px;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+.popular-treatments {
+  width: 100%;
+  padding: 95px 5%;
+  background: #f1f5ef;
+  box-sizing: border-box;
+}
+
+/* =================================
+   SECTION HEADER
+================================= */
+
+.popular-treatments-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 48px;
+}
+
+.popular-treatments-heading {
+  max-width: 760px;
+}
+
+.popular-treatments-heading > span {
+  display: inline-block;
+  color: #176457;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.2px;
+}
+
+.popular-treatments-heading > span::after {
+  content: "";
+  display: block;
+  width: 30px;
+  height: 2px;
+  margin-top: 10px;
+  background: #176457;
+}
+
+.popular-treatments-heading h2 {
+  color: #174a43;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(35px, 4.2vw, 51px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.popular-treatments-heading h2 em {
+  display: block;
+  color: #789b8b;
+  font-style: normal;
+}
+
+.popular-treatments-heading p {
+  max-width: 650px;
+  color: #65746d;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* =================================
+   TREATMENTS GRID
+================================= */
+
+.popular-treatments-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+/* =================================
+   TREATMENT CARD
+================================= */
+
+.popular-treatment-card {
+  min-width: 0;
+  background: #ffffff;
+  border: 1px solid #e5ebe4;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.popular-treatment-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(23, 74, 67, 0.08);
+}
+
+/* =================================
+   IMAGE
+================================= */
+
+.popular-treatment-image {
+  width: 100%;
+  height: 225px;
+  overflow: hidden;
+  background: #dceee6;
+}
+
+.popular-treatment-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.popular-treatment-card:hover .popular-treatment-image img {
+  transform: scale(1.045);
+}
+
+/* =================================
+   CARD CONTENT
+================================= */
+
+.popular-treatment-content {
+  padding: 27px 26px 30px;
+}
+
+.popular-treatment-category {
+  display: inline-block;
+  color: #176457;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.popular-treatment-category::after {
+  content: "";
+  display: block;
+  width: 23px;
+  height: 2px;
+  margin-top: 8px;
+  background: #176457;
+}
+
+.popular-treatment-content h3 {
+  color: #174a43;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.3;
+  margin: 15px 0 12px;
+}
+
+.popular-treatment-content p {
+  min-height: 75px;
+  color: #748078;
+  font-size: 13px;
+  line-height: 1.85;
+  margin: 0;
+}
+
+/* =================================
+   BOTTOM ASSISTANCE AREA
+================================= */
+
+.popular-treatments-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  margin-top: 55px;
+  padding: 30px 0;
+  border-top: 1px solid #d8e2d8;
+  border-bottom: 1px solid #d8e2d8;
+}
+
+.popular-treatments-bottom-text {
+  max-width: 620px;
+}
+
+.popular-treatments-bottom h3 {
+  color: #174a43;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 25px;
+  font-weight: 500;
+  margin: 0 0 10px;
+}
+
+.popular-treatments-bottom p {
+  color: #65746d;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.popular-treatments-bottom a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 15px 22px;
+  background: #174a43;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  border: 1px solid #174a43;
+  transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* GREEN HOVER */
+
+.popular-treatments-wrapper .popular-treatments-bottom a:hover,
+.popular-treatments-wrapper .popular-treatments-bottom a:hover span {
+  background: #176457 !important;
+  color: #ffffff !important;
+  border-color: #176457 !important;
+}
+
+/* =================================
+   MEDICAL DISCLAIMER
+================================= */
+
+.popular-treatments-disclaimer {
+  color: #849087;
+  font-size: 11px;
+  line-height: 1.8;
+  margin: 22px 0 0;
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 1000px) {
+  .popular-treatments-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 650px) {
+  .popular-treatments-wrapper {
+    padding: 0 4% 20px;
+  }
+
+  .popular-treatments {
+    padding: 65px 6%;
+  }
+
+  .popular-treatments-header {
+    margin-bottom: 35px;
+  }
+
+  .popular-treatments-heading h2 {
+    font-size: 36px;
+  }
+
+  .popular-treatments-heading p {
+    font-size: 13px;
+  }
+
+  .popular-treatments-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .popular-treatment-image {
+    height: 220px;
+  }
+
+  .popular-treatment-content {
+    padding: 24px 22px 27px;
+  }
+
+  .popular-treatment-content p {
+    min-height: auto;
+  }
+
+  .popular-treatments-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 22px;
+    margin-top: 40px;
+  }
+
+  .popular-treatments-bottom h3 {
+    font-size: 23px;
+  }
+}

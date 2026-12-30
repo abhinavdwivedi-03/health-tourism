@@ -1,0 +1,248 @@
+
+/* DESTINATIONS HERO */
+
+.destinations-hero {
+  width: calc(100% - 48px);
+  min-height: 680px;
+  margin: 24px auto;
+  padding: 85px 6%;
+  background: #f5f8f4;
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: 75px;
+  box-sizing: border-box;
+}
+
+/* CONTENT */
+
+.destinations-hero-content {
+  max-width: 650px;
+}
+
+.destinations-hero-label {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 12px;
+  color: #176457;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 28px;
+}
+
+.destinations-hero-label::after {
+  content: "";
+  width: 30px;
+  height: 2px;
+  background: #176457;
+}
+
+.destinations-hero-content h1 {
+  color: #174a43;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(43px, 5vw, 66px);
+  font-weight: 500;
+  line-height: 1.13;
+  margin: 0 0 27px;
+}
+
+.destinations-hero-content h1 em {
+  display: block;
+  color: #789b8b;
+  font-style: normal;
+}
+
+.destinations-hero-content > p {
+  max-width: 535px;
+  color: #65746d;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0 0 35px;
+}
+
+/* BUTTONS */
+
+.destinations-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.destinations-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 25px;
+  padding: 16px 24px;
+  background: #174a43;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.destinations-primary-btn:hover {
+  background: #176457;
+  transform: translateY(-3px);
+}
+
+.destinations-primary-btn span {
+  font-size: 16px;
+}
+
+.destinations-secondary-btn {
+  color: #174a43;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid #789b8b;
+  padding-bottom: 7px;
+  transition: 0.3s ease;
+}
+
+.destinations-secondary-btn:hover {
+  color: #176457;
+  border-color: #176457;
+}
+
+/* NOTE */
+
+.destinations-hero-note {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 48px;
+}
+
+.destinations-hero-note span {
+  width: 30px;
+  height: 2px;
+  background: #789b8b;
+  flex-shrink: 0;
+}
+
+.destinations-hero-note p {
+  color: #65746d;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* IMAGE */
+
+.destinations-hero-visual {
+  position: relative;
+  width: 100%;
+  height: 510px;
+}
+
+.destinations-hero-visual > img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 3px;
+}
+
+/* FLOATING CARD */
+
+.destinations-floating-card {
+  position: absolute;
+  left: -35px;
+  bottom: 45px;
+  max-width: 270px;
+  padding: 23px 27px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(23, 74, 67, 0.12);
+}
+
+.destinations-floating-card span {
+  color: #176457;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.destinations-floating-card h3 {
+  color: #174a43;
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 10px 0 0;
+}
+
+/* IMAGE CAPTION */
+
+.destinations-image-caption {
+  position: absolute;
+  right: 0;
+  bottom: -30px;
+  color: #789b8b;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+  .destinations-hero {
+    grid-template-columns: 1fr;
+    gap: 50px;
+    padding: 75px 6%;
+  }
+
+  .destinations-hero-visual {
+    height: 450px;
+  }
+
+  .destinations-floating-card {
+    left: 20px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .destinations-hero {
+    width: calc(100% - 24px);
+    margin: 12px auto;
+    padding: 55px 6%;
+    gap: 40px;
+  }
+
+  .destinations-hero-content h1 {
+    font-size: 42px;
+  }
+
+  .destinations-hero-content > p {
+    font-size: 13px;
+  }
+
+  .destinations-hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .destinations-hero-visual {
+    height: 340px;
+  }
+
+  .destinations-floating-card {
+    left: 10px;
+    bottom: 25px;
+    padding: 18px;
+  }
+
+  .destinations-floating-card h3 {
+    font-size: 17px;
+  }
+
+  .destinations-image-caption {
+    font-size: 8px;
+  }
+}

@@ -1,0 +1,486 @@
+
+/* INTERNATIONAL PATIENT SUPPORT */
+
+.international-patient-support {
+  width: 100%;
+  padding: 105px 7% 45px;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+.international-support-inner {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* SECTION HEADER */
+
+.international-support-header {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 70px;
+  align-items: end;
+  margin-bottom: 55px;
+}
+
+.international-support-heading {
+  max-width: 720px;
+}
+
+.international-support-eyebrow {
+  display: inline-block;
+  color: #176457;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.2px;
+  padding-bottom: 9px;
+  border-bottom: 2px solid #789b8b;
+}
+
+.international-support-heading h2 {
+  color: #174a43;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(36px, 4.5vw, 53px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 22px 0 0;
+}
+
+.international-support-heading h2 em {
+  display: block;
+  color: #789b8b;
+  font-style: normal;
+}
+
+.international-support-intro {
+  max-width: 470px;
+  padding-bottom: 5px;
+}
+
+.international-support-intro p {
+  color: #65746d;
+  font-size: 13px;
+  line-height: 1.95;
+  margin: 0 0 22px;
+}
+
+.international-support-intro a {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  color: #174a43;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #789b8b;
+  transition: 0.3s ease;
+}
+
+.international-support-intro a:hover {
+  color: #176457;
+  border-color: #176457;
+}
+
+/* SUPPORT GRID */
+
+.international-support-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-bottom: 75px;
+}
+
+/* SUPPORT CARD */
+
+.international-support-card {
+  position: relative;
+  min-width: 0;
+  min-height: 285px;
+  padding: 30px 28px;
+  background: #f5f8f4;
+  border: 1px solid #e6ece6;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  overflow: hidden;
+  transition: transform 0.3s ease, background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.international-support-card:hover {
+  transform: translateY(-6px);
+  background: #ffffff;
+  box-shadow: 0 15px 35px rgba(23, 74, 67, 0.09);
+  border-color: #d5e3d9;
+}
+
+.international-support-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.international-support-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e4eee7;
+  color: #176457;
+  font-size: 23px;
+  transition: 0.3s ease;
+}
+
+.international-support-card:hover .international-support-icon {
+  background: #174a43;
+  color: #ffffff;
+}
+
+.international-support-card-arrow {
+  color: #789b8b;
+  font-size: 19px;
+  transition: 0.3s ease;
+}
+
+.international-support-card:hover .international-support-card-arrow {
+  color: #176457;
+  transform: translate(3px, -3px);
+}
+
+.international-support-card-eyebrow {
+  color: #176457;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  margin-bottom: 12px;
+}
+
+.international-support-card h3 {
+  color: #174a43;
+  font-family: "Playfair Display", serif;
+  font-size: 23px;
+  font-weight: 500;
+  line-height: 1.35;
+  margin: 0 0 13px;
+}
+
+.international-support-card p {
+  color: #748078;
+  font-size: 12px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+.international-support-card-line {
+  width: 42px;
+  height: 2px;
+  background: #789b8b;
+  margin-top: auto;
+  padding-top: 0;
+  position: relative;
+  top: 22px;
+  transition: width 0.3s ease;
+}
+
+.international-support-card:hover .international-support-card-line {
+  width: 75px;
+  background: #176457;
+}
+
+/* FINAL CTA PANEL */
+
+.international-support-cta {
+  width: 100%;
+  min-height: 440px;
+  padding: 65px 7%;
+  background: #174a43;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 50px;
+  box-sizing: border-box;
+  overflow: hidden;
+  position: relative;
+}
+
+.international-support-cta-content {
+  max-width: 650px;
+  position: relative;
+  z-index: 2;
+}
+
+.international-support-cta-label {
+  display: inline-block;
+  color: #bfe9df;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  padding-bottom: 9px;
+  border-bottom: 2px solid #789b8b;
+}
+
+.international-support-cta-content h2 {
+  color: #ffffff;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(36px, 4.2vw, 50px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 22px 0;
+}
+
+.international-support-cta-content h2 em {
+  display: block;
+  color: #bfe9df;
+  font-style: normal;
+}
+
+.international-support-cta-content > p {
+  max-width: 510px;
+  color: #d0e0d9;
+  font-size: 13px;
+  line-height: 1.9;
+  margin: 0 0 30px;
+}
+
+/* CTA BUTTONS */
+
+.international-support-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 28px;
+}
+
+.international-support-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 22px;
+  padding: 16px 24px;
+  background: #bfe9df;
+  color: #174a43;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.international-support-primary:hover {
+  background: #ffffff;
+  transform: translateY(-3px);
+}
+
+.international-support-secondary {
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid #bfe9df;
+  padding-bottom: 7px;
+  transition: 0.3s ease;
+}
+
+.international-support-secondary:hover {
+  color: #bfe9df;
+}
+
+/* BRAND VISUAL */
+
+.international-support-brand-visual {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 20px;
+}
+
+.international-support-orbit {
+  width: 245px;
+  height: 245px;
+  border: 1px solid rgba(191, 233, 223, 0.45);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.international-support-orbit::before {
+  content: "";
+  position: absolute;
+  inset: 15px;
+  border: 1px solid rgba(191, 233, 223, 0.25);
+  border-radius: 50%;
+}
+
+.international-support-orbit::after {
+  content: "";
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  top: 28px;
+  right: 42px;
+  background: #bfe9df;
+  border-radius: 50%;
+}
+
+.international-support-orbit-inner {
+  width: 175px;
+  height: 175px;
+  border-radius: 50%;
+  background: rgba(191, 233, 223, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.international-support-orbit-inner span {
+  color: #bfe9df;
+  font-family: "Playfair Display", serif;
+  font-size: 120px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.international-support-brand {
+  text-align: center;
+  margin-top: 23px;
+}
+
+.international-support-brand > span {
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.international-support-brand p {
+  color: #bfe9df;
+  font-family: "Playfair Display", serif;
+  font-size: 14px;
+  margin: 8px 0 0;
+}
+
+.international-support-brand-caption {
+  color: rgba(191, 233, 223, 0.55);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  margin-top: 27px;
+}
+
+/* DISCLAIMER */
+
+.international-support-disclaimer {
+  max-width: 900px;
+  color: #89958d;
+  font-size: 10px;
+  line-height: 1.8;
+  text-align: center;
+  margin: 27px auto 0;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+  .international-support-header {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .international-support-intro {
+    max-width: 650px;
+  }
+
+  .international-support-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .international-support-cta {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .international-support-brand-visual {
+    padding-top: 10px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .international-patient-support {
+    padding: 75px 6% 30px;
+  }
+
+  .international-support-header {
+    gap: 22px;
+    margin-bottom: 38px;
+  }
+
+  .international-support-heading h2 {
+    font-size: 37px;
+  }
+
+  .international-support-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-bottom: 55px;
+  }
+
+  .international-support-card {
+    min-height: 260px;
+    padding: 27px 24px;
+  }
+
+  .international-support-card-top {
+    margin-bottom: 25px;
+  }
+
+  .international-support-card h3 {
+    font-size: 22px;
+  }
+
+  .international-support-cta {
+    padding: 45px 25px;
+    min-height: auto;
+    gap: 40px;
+  }
+
+  .international-support-cta-content h2 {
+    font-size: 36px;
+  }
+
+  .international-support-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .international-support-brand-visual {
+    padding: 0;
+  }
+
+  .international-support-orbit {
+    width: 205px;
+    height: 205px;
+  }
+
+  .international-support-orbit-inner {
+    width: 145px;
+    height: 145px;
+  }
+
+  .international-support-orbit-inner span {
+    font-size: 100px;
+  }
+
+  .international-support-disclaimer {
+    margin-top: 22px;
+  }
+}

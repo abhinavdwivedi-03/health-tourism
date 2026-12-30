@@ -1,0 +1,203 @@
+
+/* ==============================
+   WHY AUREVIA SECTION
+================================ */
+
+.why-aurevia-section {
+  width: 100%;
+  padding: 105px 7%;
+  background: #FFFFFF;
+}
+
+/* HEADER */
+
+.why-aurevia-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 55px;
+  margin-bottom: 55px;
+}
+
+.why-aurevia-header > div {
+  max-width: 650px;
+}
+
+.why-aurevia-label {
+  color: var(--color-secondary);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  margin-bottom: 20px;
+}
+
+.why-aurevia-header h2 {
+  color: var(--color-primary);
+  font-size: clamp(42px, 4.5vw, 60px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.why-aurevia-header h2 span {
+  color: var(--color-secondary);
+}
+
+.why-aurevia-intro {
+  max-width: 390px;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.9;
+  padding-bottom: 7px;
+}
+
+/* CARD GRID */
+
+.why-aurevia-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+}
+
+/* CARDS */
+
+.why-aurevia-card {
+  min-height: 340px;
+  padding: 25px 22px;
+  display: flex;
+  flex-direction: column;
+  background: #F5F8F4;
+  border: 1px solid #E5EBE4;
+  border-radius: 14px;
+  transition: all 0.35s ease;
+}
+
+.why-aurevia-card:hover {
+  transform: translateY(-7px);
+  background: #174A43;
+  border-color: #174A43;
+  box-shadow: 0 15px 35px rgba(23, 74, 67, 0.12);
+}
+
+/* CARD TOP */
+
+.why-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--color-secondary);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.why-card-arrow {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #CBD9CE;
+  border-radius: 50%;
+  font-size: 17px;
+  transition: all 0.3s ease;
+}
+
+.why-aurevia-card:hover .why-card-top {
+  color: #BFE9DF;
+}
+
+.why-aurevia-card:hover .why-card-arrow {
+  color: #FFFFFF;
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: translate(3px, -3px);
+}
+
+/* CARD CONTENT */
+
+.why-card-content {
+  margin-top: 65px;
+}
+
+.why-card-content h3 {
+  color: var(--color-primary);
+  font-size: 23px;
+  font-weight: 500;
+  line-height: 1.35;
+  margin-bottom: 14px;
+  transition: color 0.3s ease;
+}
+
+.why-card-content p {
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 1.85;
+  transition: color 0.3s ease;
+}
+
+.why-aurevia-card:hover .why-card-content h3 {
+  color: #FFFFFF;
+}
+
+.why-aurevia-card:hover .why-card-content p {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* CARD BOTTOM */
+
+.why-card-bottom {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid #DFE7DE;
+  color: var(--color-secondary);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.why-aurevia-card:hover .why-card-bottom {
+  color: #BFE9DF;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .why-aurevia-section {
+    padding: 85px 6%;
+  }
+
+  .why-aurevia-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .why-aurevia-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .why-aurevia-section {
+    padding: 65px 5%;
+  }
+
+  .why-aurevia-header h2 {
+    font-size: 40px;
+  }
+
+  .why-aurevia-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .why-aurevia-card {
+    min-height: 300px;
+    padding: 25px;
+  }
+
+  .why-card-content {
+    margin-top: 45px;
+  }
+}

@@ -1,0 +1,429 @@
+
+/* =================================
+   ASSISTANCE SECTION
+================================= */
+
+.assistance-section {
+  width: 100%;
+  padding: 65px 5% 75px;
+  background: #ffffff;
+}
+
+.assistance-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* =================================
+   SECTION HEADER
+================================= */
+
+.assistance-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 35px;
+  margin-bottom: 32px;
+}
+
+.assistance-heading {
+  max-width: 660px;
+}
+
+.assistance-label {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 20px;
+  color: #174a43;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.assistance-label::before {
+  content: "";
+  width: 24px;
+  height: 1px;
+  background: #174a43;
+}
+
+.assistance-heading h2 {
+  max-width: 620px;
+  margin: 0 0 17px;
+  color: #182d2a;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(40px, 4.5vw, 55px);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -1.5px;
+}
+
+.assistance-heading h2 span {
+  display: block;
+}
+
+.assistance-description {
+  max-width: 590px;
+  margin: 0;
+  color: #64716c;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* =================================
+   VIEW ALL LINK
+================================= */
+
+.assistance-view-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  margin-bottom: 12px;
+  color: #174a43;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: gap 0.3s ease;
+}
+
+.assistance-view-link span {
+  font-size: 19px;
+  font-weight: 400;
+}
+
+.assistance-view-link:hover {
+  gap: 18px;
+}
+
+/* =================================
+   MAIN SERVICE GRID
+================================= */
+
+.assistance-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 15px;
+  align-items: stretch;
+}
+
+/* =================================
+   FEATURED VISA CARD
+================================= */
+
+.assistance-featured-card {
+  position: relative;
+  min-height: 455px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  border-radius: 18px;
+  background-image: url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1400&q=85");
+  background-size: cover;
+  background-position: center;
+  text-decoration: none;
+  isolation: isolate;
+}
+
+.assistance-featured-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    180deg,
+    rgba(10, 30, 29, 0.02) 10%,
+    rgba(10, 30, 29, 0.30) 48%,
+    rgba(10, 42, 39, 0.97) 100%
+  );
+  transition: background 0.3s ease;
+}
+
+.assistance-featured-card:hover::before {
+  background: linear-gradient(
+    180deg,
+    rgba(10, 30, 29, 0.08) 5%,
+    rgba(10, 30, 29, 0.38) 45%,
+    rgba(10, 42, 39, 0.99) 100%
+  );
+}
+
+.assistance-featured-content {
+  width: 100%;
+  padding: 30px;
+  color: #ffffff;
+}
+
+.assistance-featured-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 13px;
+  margin-bottom: 18px;
+  border-radius: 30px;
+  background: #ffffff;
+  color: #174a43;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.assistance-tag-icon {
+  font-size: 13px;
+}
+
+.assistance-featured-content h3 {
+  margin: 0 0 10px;
+  color: #ffffff;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(27px, 3vw, 37px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.assistance-featured-content p {
+  max-width: 490px;
+  margin: 0 0 19px;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.assistance-featured-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.assistance-featured-link span {
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.assistance-featured-card:hover
+.assistance-featured-link span {
+  transform: translateX(5px);
+}
+
+/* =================================
+   FOUR SMALL CARDS
+================================= */
+
+.assistance-small-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.assistance-card {
+  position: relative;
+  min-width: 0;
+  min-height: 220px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  border: 1px solid #e2e5dd;
+  border-radius: 17px;
+  background: #f9f9f4;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.assistance-card:hover {
+  transform: translateY(-4px);
+  border-color: #b8cec1;
+  background: #f3f7f1;
+  box-shadow: 0 10px 25px rgba(23, 74, 67, 0.06);
+}
+
+/* CARD ICON */
+
+.assistance-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.assistance-card-icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  background: #e7f0e9;
+}
+
+.assistance-card-icon svg {
+  width: 21px;
+  height: 21px;
+  stroke: #176457;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.assistance-card-arrow {
+  align-self: flex-start;
+  color: #176457;
+  font-size: 19px;
+  transition: transform 0.3s ease;
+}
+
+.assistance-card:hover .assistance-card-arrow {
+  transform: translate(3px, -3px);
+}
+
+/* CARD TEXT */
+
+.assistance-card h3 {
+  margin: 0 0 8px;
+  color: #1b302d;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(18px, 1.8vw, 22px);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.assistance-card p {
+  margin: 0;
+  color: #64716c;
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 1000px) {
+  .assistance-section {
+    padding: 55px 5%;
+  }
+
+  .assistance-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .assistance-featured-card {
+    min-height: 430px;
+  }
+
+  .assistance-small-grid {
+    gap: 12px;
+  }
+
+  .assistance-card {
+    min-height: 205px;
+    padding: 16px;
+  }
+
+  .assistance-card h3 {
+    font-size: 18px;
+  }
+
+  .assistance-featured-content {
+    padding: 23px;
+  }
+}
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 700px) {
+  .assistance-section {
+    padding: 48px 5% 55px;
+  }
+
+  .assistance-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+    margin-bottom: 25px;
+  }
+
+  .assistance-heading h2 {
+    font-size: 40px;
+  }
+
+  .assistance-description {
+    font-size: 13px;
+  }
+
+  .assistance-view-link {
+    margin-bottom: 0;
+  }
+
+  .assistance-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .assistance-featured-card {
+    min-height: 390px;
+  }
+
+  .assistance-featured-content {
+    padding: 23px;
+  }
+
+  .assistance-featured-content h3 {
+    font-size: 29px;
+  }
+
+  .assistance-small-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto;
+    gap: 12px;
+  }
+
+  .assistance-card {
+    min-height: 205px;
+    padding: 17px;
+  }
+
+  .assistance-card h3 {
+    font-size: 18px;
+  }
+}
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 420px) {
+  .assistance-heading h2 {
+    font-size: 36px;
+  }
+
+  .assistance-featured-card {
+    min-height: 350px;
+  }
+
+  .assistance-featured-content {
+    padding: 19px;
+  }
+
+  .assistance-small-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .assistance-card {
+    min-height: 175px;
+    padding: 19px;
+  }
+
+  .assistance-card h3 {
+    font-size: 20px;
+  }
+}

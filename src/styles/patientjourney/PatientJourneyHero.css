@@ -1,0 +1,242 @@
+
+/* PATIENT JOURNEY HERO */
+
+.patient-journey-hero {
+  width: 100%;
+  min-height: 680px;
+  padding: 90px 7%;
+  background: #f5f8f4;
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: 75px;
+  box-sizing: border-box;
+}
+
+/* CONTENT */
+
+.patient-journey-hero-content {
+  max-width: 650px;
+}
+
+.patient-journey-hero-label {
+  display: inline-block;
+  color: #176457;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 28px;
+  position: relative;
+  padding-bottom: 12px;
+}
+
+.patient-journey-hero-label::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 30px;
+  height: 2px;
+  background: #789b8b;
+}
+
+.patient-journey-hero-content h1 {
+  color: #174a43;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(43px, 5vw, 67px);
+  font-weight: 500;
+  line-height: 1.13;
+  margin: 0 0 27px;
+}
+
+.patient-journey-hero-content h1 em {
+  display: block;
+  color: #789b8b;
+  font-style: normal;
+}
+
+.patient-journey-hero-content > p {
+  max-width: 535px;
+  color: #65746d;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0 0 35px;
+}
+
+/* BUTTONS */
+
+.patient-journey-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.patient-journey-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 25px;
+  padding: 16px 24px;
+  background: #174a43;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.patient-journey-primary-btn:hover {
+  background: #176457;
+  transform: translateY(-3px);
+}
+
+.patient-journey-secondary-btn {
+  color: #174a43;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid #789b8b;
+  padding-bottom: 7px;
+  transition: 0.3s ease;
+}
+
+.patient-journey-secondary-btn:hover {
+  color: #176457;
+}
+
+/* NOTE */
+
+.patient-journey-hero-note {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 48px;
+}
+
+.journey-note-line {
+  width: 35px;
+  height: 1px;
+  background: #789b8b;
+  flex-shrink: 0;
+}
+
+.patient-journey-hero-note p {
+  color: #65746d;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* IMAGE */
+
+.patient-journey-hero-visual {
+  position: relative;
+  width: 100%;
+  height: 490px;
+}
+
+.patient-journey-hero-visual > img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* FLOATING CARD */
+
+.patient-journey-floating-card {
+  position: absolute;
+  left: -35px;
+  bottom: 45px;
+  max-width: 270px;
+  padding: 23px 27px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(23, 74, 67, 0.12);
+}
+
+.patient-journey-floating-card span {
+  color: #176457;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.patient-journey-floating-card h3 {
+  color: #174a43;
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  font-weight: 500;
+  margin: 10px 0 0;
+  line-height: 1.4;
+}
+
+/* IMAGE CAPTION */
+
+.patient-journey-image-caption {
+  position: absolute;
+  right: 0;
+  bottom: -30px;
+  color: #789b8b;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+  .patient-journey-hero {
+    grid-template-columns: 1fr;
+    gap: 50px;
+    padding: 75px 6%;
+  }
+
+  .patient-journey-hero-visual {
+    height: 450px;
+  }
+
+  .patient-journey-floating-card {
+    left: 20px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .patient-journey-hero {
+    padding: 60px 6%;
+    gap: 40px;
+  }
+
+  .patient-journey-hero-content h1 {
+    font-size: 42px;
+  }
+
+  .patient-journey-hero-content > p {
+    font-size: 13px;
+  }
+
+  .patient-journey-hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .patient-journey-hero-visual {
+    height: 340px;
+  }
+
+  .patient-journey-floating-card {
+    left: 10px;
+    bottom: 25px;
+    padding: 18px;
+  }
+
+  .patient-journey-floating-card h3 {
+    font-size: 17px;
+  }
+
+  .patient-journey-image-caption {
+    font-size: 8px;
+  }
+}

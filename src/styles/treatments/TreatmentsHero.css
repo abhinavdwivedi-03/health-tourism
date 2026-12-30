@@ -1,0 +1,261 @@
+
+/* ==============================
+   TREATMENTS HERO WRAPPER
+================================ */
+
+.treatments-hero-wrapper {
+  width: 100%;
+  padding: 28px 3% 32px;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+/* ==============================
+   HERO SECTION
+================================ */
+
+.treatments-hero {
+  width: 100%;
+  min-height: 650px;
+  padding: 85px 5%;
+  background: #f1f5ef;
+  border-radius: 3px;
+
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: 75px;
+
+  box-sizing: border-box;
+}
+
+/* CONTENT */
+
+.treatments-hero-content {
+  max-width: 650px;
+}
+
+.treatments-hero-label {
+  display: inline-block;
+  color: #176457;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.3px;
+  margin-bottom: 30px;
+}
+
+.treatments-hero-label::after {
+  content: "";
+  display: block;
+  width: 30px;
+  height: 2px;
+  background: #176457;
+  margin-top: 11px;
+}
+
+.treatments-hero-content h1 {
+  color: #174a43;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(44px, 5vw, 67px);
+  font-weight: 500;
+  line-height: 1.13;
+  margin: 0 0 27px;
+}
+
+.treatments-hero-content h1 em {
+  display: block;
+  color: #789b8b;
+  font-style: normal;
+}
+
+.treatments-hero-content > p {
+  max-width: 530px;
+  color: #65746d;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0 0 35px;
+}
+
+/* BUTTONS */
+
+.treatments-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.treatments-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 25px;
+  padding: 16px 24px;
+  background: #174a43;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.treatments-primary-btn:hover {
+  background: #176457;
+  transform: translateY(-3px);
+}
+
+.treatments-secondary-btn {
+  color: #174a43;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid #789b8b;
+  padding-bottom: 7px;
+  transition: 0.3s ease;
+}
+
+.treatments-secondary-btn:hover {
+  color: #176457;
+}
+
+/* NOTE */
+
+.treatments-hero-note {
+  margin-top: 43px;
+}
+
+.treatments-hero-note p {
+  color: #65746d;
+  font-size: 12px;
+  letter-spacing: 0.3px;
+  margin: 0;
+}
+
+/* IMAGE */
+
+.treatments-hero-visual {
+  position: relative;
+  width: 100%;
+  height: 470px;
+}
+
+.treatments-hero-visual > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 3px;
+  display: block;
+}
+
+/* FLOATING CARD */
+
+.treatments-hero-card {
+  position: absolute;
+  left: -35px;
+  bottom: 50px;
+  max-width: 260px;
+  padding: 24px 27px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(23, 74, 67, 0.12);
+}
+
+.treatments-hero-card span {
+  color: #176457;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.treatments-hero-card span::after {
+  content: "";
+  display: block;
+  width: 25px;
+  height: 2px;
+  background: #176457;
+  margin-top: 8px;
+}
+
+.treatments-hero-card h3 {
+  color: #174a43;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 10px 0 0;
+}
+
+/* CAPTION */
+
+.treatments-hero-caption {
+  position: absolute;
+  right: 0;
+  bottom: -28px;
+  color: #176457;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+  .treatments-hero-wrapper {
+    padding: 22px 3% 28px;
+  }
+
+  .treatments-hero {
+    grid-template-columns: 1fr;
+    gap: 45px;
+    padding: 65px 6%;
+  }
+
+  .treatments-hero-visual {
+    height: 450px;
+  }
+
+  .treatments-hero-card {
+    left: 20px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .treatments-hero-wrapper {
+    padding: 15px 3% 22px;
+  }
+
+  .treatments-hero {
+    padding: 55px 6%;
+    gap: 38px;
+  }
+
+  .treatments-hero-content h1 {
+    font-size: 42px;
+  }
+
+  .treatments-hero-content > p {
+    font-size: 13px;
+  }
+
+  .treatments-hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .treatments-hero-visual {
+    height: 340px;
+  }
+
+  .treatments-hero-card {
+    left: 10px;
+    bottom: 22px;
+    padding: 18px;
+    max-width: 230px;
+  }
+
+  .treatments-hero-caption {
+    font-size: 8px;
+    letter-spacing: 1.3px;
+  }
+}

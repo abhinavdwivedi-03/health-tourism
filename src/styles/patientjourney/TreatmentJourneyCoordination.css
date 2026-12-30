@@ -1,0 +1,274 @@
+
+/* =================================
+   TREATMENT JOURNEY COORDINATION
+================================= */
+
+.treatment-journey-section {
+  width: 100%;
+  padding: 105px 7%;
+  background: #f5f8f4;
+  box-sizing: border-box;
+}
+
+.treatment-journey-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* =================================
+   SECTION HEADING
+================================= */
+
+.treatment-journey-heading {
+  max-width: 780px;
+  margin-bottom: 65px;
+}
+
+.treatment-journey-label {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #176457;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+
+.treatment-journey-heading h2 {
+  margin: 0 0 22px;
+  color: #174a43;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(34px, 4.2vw, 55px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.treatment-journey-heading h2 span {
+  display: block;
+  color: #78958a;
+}
+
+.treatment-journey-heading p {
+  max-width: 680px;
+  margin: 0;
+  color: #64736c;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* =================================
+   MAIN CONTENT
+================================= */
+
+.treatment-journey-content {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 65px;
+  align-items: stretch;
+}
+
+/* =================================
+   IMAGE AREA
+================================= */
+
+.treatment-journey-image {
+  position: relative;
+  min-height: 570px;
+  overflow: hidden;
+  border-radius: 5px;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(13, 42, 37, 0.05) 10%,
+      rgba(13, 42, 37, 0.82) 100%
+    ),
+    url("https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1100&q=85");
+
+  background-position: center;
+  background-size: cover;
+}
+
+.treatment-journey-image-overlay {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 45px;
+}
+
+.treatment-journey-image-overlay span {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: #bfe9df;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.treatment-journey-image-overlay h3 {
+  margin: 0;
+  color: #ffffff;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(28px, 3vw, 39px);
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+/* =================================
+   SUPPORT LIST
+================================= */
+
+.treatment-journey-list {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.treatment-journey-item {
+  display: flex;
+  gap: 25px;
+  padding: 28px 0;
+  border-bottom: 1px solid #dce6df;
+}
+
+.treatment-journey-item:first-child {
+  padding-top: 0;
+}
+
+.treatment-journey-number {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  border: 1px solid #a9c8bd;
+  border-radius: 50%;
+  color: #174a43;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.treatment-journey-item-content h3 {
+  margin: 2px 0 10px;
+  color: #174a43;
+  font-family: "Playfair Display", serif;
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.treatment-journey-item-content p {
+  max-width: 490px;
+  margin: 0;
+  color: #68766f;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* =================================
+   MEDICAL DISCLAIMER
+================================= */
+
+.treatment-journey-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-top: 55px;
+  padding: 22px 25px;
+  background: #e8f0e9;
+  border-left: 3px solid #176457;
+}
+
+.treatment-journey-note-icon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 23px;
+  height: 23px;
+  border: 1px solid #174a43;
+  border-radius: 50%;
+  color: #174a43;
+  font-family: serif;
+  font-size: 14px;
+  font-style: italic;
+}
+
+.treatment-journey-note p {
+  margin: 0;
+  color: #53675e;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 1000px) {
+  .treatment-journey-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+  }
+
+  .treatment-journey-image {
+    min-height: 540px;
+  }
+
+  .treatment-journey-image-overlay {
+    padding: 30px;
+  }
+}
+
+@media (max-width: 700px) {
+  .treatment-journey-section {
+    padding: 75px 6%;
+  }
+
+  .treatment-journey-heading {
+    margin-bottom: 40px;
+  }
+
+  .treatment-journey-content {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .treatment-journey-image {
+    min-height: 420px;
+  }
+
+  .treatment-journey-image-overlay {
+    padding: 27px;
+  }
+
+  .treatment-journey-item {
+    gap: 17px;
+    padding: 23px 0;
+  }
+
+  .treatment-journey-item-content h3 {
+    font-size: 21px;
+  }
+
+  .treatment-journey-note {
+    margin-top: 35px;
+    padding: 18px;
+  }
+}
+
+@media (max-width: 420px) {
+  .treatment-journey-image {
+    min-height: 350px;
+  }
+
+  .treatment-journey-number {
+    width: 36px;
+    height: 36px;
+    font-size: 11px;
+  }
+
+  .treatment-journey-item-content h3 {
+    font-size: 19px;
+  }
+}
